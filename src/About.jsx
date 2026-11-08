@@ -49,7 +49,7 @@ export const About = () => {
           <div className="row align-items-center">
             <div className="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
               <span className="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold mb-2">FULL STACK DEVELOPER & MENTOR</span>
-              <h3 className="text-dark fw-bold display-6">Azeez Ololade</h3>
+              <h3 className="text-dark fw-bold display-6">Azeez Ololade <span className="text-info fs-4 fw-medium">(hayZed)</span></h3>
               <p className="text-muted mb-0">Specialized in robust, real-time architectures</p>
             </div>
             <div className="col-lg-8 border-start-lg">

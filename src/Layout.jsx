@@ -18,7 +18,7 @@ export const Layout = () => {
         <div className="container">
           {/* Brand Logo */}
           <Link className="navbar-brand fw-bold fs-4 text-info tracking-tight" to="/" onClick={handleClose}>
-            Azeez
+            hayZed
           </Link>
 
           {/* Responsive Hamburger Menu Toggler Button */}
@@ -146,7 +146,7 @@ export const Footer = () => {
     <footer className="bg-dark border-top border-secondary py-4 mt-auto">
       <div className="container text-center">
         <p className="text-secondary small mb-0 tracking-wide">
-          Developed by <span className="text-white fw-medium">Azeez Ololade</span> &copy; 2026
+          Developed by <span className="text-white fw-medium">Azeez Ololade (hayZed)</span> &copy; 2026
         </p>
       </div>
     </footer>

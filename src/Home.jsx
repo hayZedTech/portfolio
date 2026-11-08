@@ -86,7 +86,7 @@ export const Home = () => {
                 {/* Floating Avatar Frame */}
                 <motion.img 
                   src={prof1} 
-                  alt="Azeez Ololade Profile" 
+                  alt="Azeez Ololade (hayZed) Profile" 
                   className="img-fluid rounded-circle position-relative shadow-lg border border-4 border-white" 
                   style={{ 
                     maxWidth: "320px", 
@@ -128,7 +128,7 @@ export const Home = () => {
                   className="text-dark fw-black display-3 mb-2 tracking-tight" 
                   style={{ fontWeight: "900" }}
                 >
-                  AZEEZ OLOLADE
+                  AZEEZ OLOLADE <span className="text-info fw-bold fs-2 d-inline-block">(hayZed)</span>
                 </motion.h1>
                 
                 <motion.h3 variants={itemVariants} className="text-muted fw-semibold fs-3 mb-4">
