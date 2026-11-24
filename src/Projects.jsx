@@ -24,10 +24,9 @@ import qidaf_showcase from "./Images/qidaf_showcase.png";
 export const Projects = () => {
   const [showModal, setShowModal] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
-  const [activeTab, setActiveTab] = useState("flagship");
+  const [activeTab, setActiveTab] = useState("web");
 
   const categories = [
-    { id: "flagship", label: "Flagship Systems ⭐" },
     { id: "web", label: "Frontend & Fullstack Web 🌐" },
     { id: "backend", label: "Backend Engines ⚙️" },
     { id: "mobile", label: "Mobile Apps 📱" }
@@ -36,7 +35,7 @@ export const Projects = () => {
   const projects = [
     {
       id: 16,
-      categories: ["flagship", "web", "backend", "mobile"],
+      categories: ["web", "backend", "mobile"],
       isPrivate: true,
       roleBadge: "Core Dev Team · Private",
       title: "Qidvent — Multi-Platform ERP, POS & Inventory Suite",
@@ -55,7 +54,7 @@ export const Projects = () => {
     },
     {
       id: 4,
-      categories: ["flagship", "web", "backend"],
+      categories: ["web", "backend"],
       isPrivate: true,
       roleBadge: "Core Dev Team · Private",
       title: "Qidaf — Multi-Vendor E-Commerce Marketplace & Mobile API",
@@ -74,7 +73,7 @@ export const Projects = () => {
     },
     {
       id: 9,
-      categories: ["flagship", "web"],
+      categories: ["web"],
       title: "Stephotec Student & Institution Portal",
       desc: "An enterprise-grade education management portal built with Next.js 16, React 19, Material-UI, and Tailwind CSS, powered by a high-performance Python & Django REST Framework backend with PostgreSQL. Features dynamic role-based dashboards (Admin & Student), advanced data grids for student records, interactive weekly timetable scheduling, course progress tracking, automated ID card & certificate generation (PDF/canvas), quiz player engine, and RESTful API integration with JWT session security.",
       img: stephotec_portal,
@@ -86,7 +85,7 @@ export const Projects = () => {
     },
     {
       id: 13,
-      categories: ["flagship", "backend"],
+      categories: ["backend"],
       title: "Multi-Tenant SaaS B2B Inventory API",
       desc: "An enterprise-grade headless commerce backend featuring strict row-level tenant isolation via thread-local middleware and a custom database query manager. Includes a high-concurrency order engine protected by PostgreSQL pessimistic locks (SELECT FOR UPDATE) to prevent race conditions, and an asynchronous processing tier using Celery and Redis to handle bulk CSV reporting and automated webhook dispatch systems.",
       img: multitenant_saas,
@@ -97,7 +96,7 @@ export const Projects = () => {
     },
     {
       id: 15,
-      categories: ["flagship", "backend"],
+      categories: ["backend"],
       title: "Stephotec Student Management API",
       desc: "An enterprise-grade education management backend built using Django REST Framework and PostgreSQL. Features multi-course student enrollment pipelines, per-course auto-generated matriculation IDs, course history tracking, JWT authentication, and automated OpenAPI 3.0 specs. Includes standalone, read-only Redoc interactive documentation displaying 50+ endpoints, schemas, and request/response models in a Stripe-style 3-column layout without live database exposure.",
       img: stephotec_api_docs,
@@ -109,7 +108,7 @@ export const Projects = () => {
     },
     {
       id: 14,
-      categories: ["flagship", "mobile"],
+      categories: ["mobile"],
       title: "TradeTalk Real-Time Chat & Business App",
       desc: "A feature-rich real-time communication platform built with React Native and Supabase backend. It features instant direct messaging, live online presence & typing indicators, voice note recording & audio playback, dynamic light/dark theme switching, full-text message search, push notifications with Firebase FCM/Expo, and user blocking & moderation workflows.",
       img: tradetalk,
