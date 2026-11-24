@@ -3,44 +3,52 @@ import { motion } from "framer-motion";
 export const Skills = () => {
   const skillCategories = [
     {
-      category: "Frontend & Mobile Engine",
+      category: "Frontend, Mobile & Desktop",
       icon: "💻",
-      description: "Developing cross-platform applications and semantic, scalable web interfaces.",
+      description: "Delivering responsive web platforms, desktop installers, and cross-platform mobile apps.",
       skills: [
-        { name: "React / React.js", icon: "/icons/react1.png" },
+        { name: "React / React.js (Vite)", icon: "/icons/react1.png" },
+        { name: "Next.js (SSR)", icon: "/icons/next.png" },
+        { name: "TypeScript / JavaScript (ES6+)", icon: "/icons/typescript.png" },
         { name: "React Native & Expo", icon: "/icons/react1.png" },
-        { name: "TypeScript / JavaScript", icon: "/icons/js1.png" },
-        { name: "Next.js", icon: "/icons/next.png" },
-        { name: "Tailwind CSS", icon: "/icons/tailwind.png" },
+        { name: "Capacitor (Android/iOS & BLE)", icon: "/icons/react1.png" },
+        { name: "Electron Desktop", icon: "/icons/deploy.png" },
+        { name: "Tailwind CSS", icon: "/icons/css1.png" },
         { name: "Material UI & Bootstrap", icon: "/icons/bootstrap1.png" },
-        { name: "Zustand & Context API", icon: "/icons/state.png" }
+        { name: "Zustand & Context API", icon: "/icons/js1.png" },
+        { name: "Recharts & Framer Motion", icon: "/icons/ui_ux1.jfif" }
       ]
     },
     {
-      category: "Backend & Cloud Ecosystem",
+      category: "Backend, Databases & Cloud",
       icon: "⚙️",
-      description: "Architecting relational schemas, secure APIs, and server processing layers.",
+      description: "Engineering high-concurrency APIs, multi-tenant SQL schemas, and async processing tiers.",
       skills: [
-        { name: "Python / Django", icon: "/icons/python.png" },
-        { name: "Django REST Framework (DRF)", icon: "/icons/drf.png" },
         { name: "Node.js & Express.js", icon: "/icons/node.png" },
-        { name: "PHP", icon: "/icons/php1.png" },
-        { name: "PostgreSQL / MySQL", icon: "/icons/sql.png" },
-        { name: "Supabase & Appwrite", icon: "/icons/supabase.png" },
+        { name: "Python / Django & DRF", icon: "/icons/python.png" },
+        { name: "PHP (Multi-Vendor & APIs)", icon: "/icons/php1.png" },
+        { name: "PostgreSQL & MySQL", icon: "/icons/sql.png" },
+        { name: "MongoDB & Redis", icon: "/icons/mongodb.png" },
+        { name: "Celery Async Workers", icon: "/icons/node.png" },
+        { name: "Supabase, Appwrite & Firebase FCM", icon: "/icons/deploy.png" },
+        { name: "Docker & GitHub Actions (CI/CD)", icon: "/icons/git.png" },
         { name: "Render & Vercel Deployment", icon: "/icons/deploy.png" }
       ]
     },
     {
-      category: "Engineering Workflows & Mentorship",
-      icon: "👥",
-      description: "Managing code distribution platforms and technical student tracks.",
+      category: "Architecture, Security & Tooling",
+      icon: "🛡️",
+      description: "Production hardening, multi-tenant data isolation, automated docs, and team workflows.",
       skills: [
-        { name: "Git & GitHub Version Control", icon: "/icons/git.png" },
-        { name: "RESTful API Architecture", icon: "/icons/api.png" },
-        { name: "Real-time Sync & WebSockets", icon: "/icons/socketio.png" },
-        { name: "Hardware Integration (Barcode/Camera)", icon: "/icons/hardware.png" },
-        { name: "Technical Mentorship & Teaching", icon: "/icons/mentorship.png" },
-        { name: "Defensive Programming", icon: "/icons/security.png" }
+        { name: "Multi-Tenant Row-Level Isolation", icon: "/icons/sql.png" },
+        { name: "Pessimistic Locking (SELECT FOR UPDATE)", icon: "/icons/sql.png" },
+        { name: "Stateless JWT, SSO & Refresh Tokens", icon: "/icons/git.png" },
+        { name: "Fine-Grained RBAC & Audit Logs", icon: "/icons/git.png" },
+        { name: "OpenAPI 3.0 (Swagger / Redoc)", icon: "/icons/deploy.png" },
+        { name: "Socket.IO & WebSockets", icon: "/icons/socketio.png" },
+        { name: "Zod, Pytest, Winston & Helmet", icon: "/icons/js1.png" },
+        { name: "Stripe API, Brevo & PDFKit", icon: "/icons/stripe.png" },
+        { name: "Git, GitHub & Technical Mentorship", icon: "/icons/git.png" }
       ]
     }
   ];
@@ -65,7 +73,7 @@ export const Skills = () => {
               style={{ height: "4px", width: "60px" }}
             ></span>
           </h2>
-          <p className="text-muted mt-2">Verified stack proficiency across core development, system runtimes, and mobile architectures</p>
+          <p className="text-muted mt-2">Verified stack proficiency across web, desktop, mobile, multi-tenant backends, and CI/CD pipelines</p>
         </div>
 
         {/* Primary Technical Matrices Grid */}
@@ -106,7 +114,7 @@ export const Skills = () => {
                         width="18" 
                         height="18"
                         className="me-2 object-contain"
-                        onError={(e) => { e.target.style.display = 'none'; }} // Fallback if icon isn't found
+                        onError={(e) => { e.target.style.display = 'none'; }}
                       />
                       {skill.name}
                     </motion.div>

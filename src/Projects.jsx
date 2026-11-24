@@ -7,8 +7,6 @@ import "./css/mystyle.css";
 
 import cbt_image from "./Images/cbt_image.png";
 import chat_img from "./Images/chat.jpg";
-import ecommerce from "./Images/ecommerce.png";
-import blog from "./Images/blog.png";
 import stripe_dashboard from "./Images/stripe_dashboard.png";    
 import vibestream from "./Images/vibestream.png";
 import expenses from "./Images/expenses.png"; 
@@ -20,63 +18,75 @@ import multitenant_saas from "./Images/multitenant-saas.png";
 import tradetalk from "./Images/tradetalk.png";
 import stephotec_api_docs from "./Images/stephotec_api_docs.jpg";
 import stephotec_portal from "./Images/stephotec_portal.png";
+import qidvent_showcase from "./Images/qidvent_showcase.png";
+import qidaf_showcase from "./Images/qidaf_showcase.png";
 
 export const Projects = () => {
   const [showModal, setShowModal] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
-  const [activeTab, setActiveTab] = useState("mobile");
+  const [activeTab, setActiveTab] = useState("flagship");
 
   const categories = [
-    { id: "mobile", label: "Mobile Apps 📱" },
+    { id: "flagship", label: "Flagship Systems ⭐" },
+    { id: "web", label: "Frontend & Fullstack Web 🌐" },
     { id: "backend", label: "Backend Engines ⚙️" },
-    { id: "web", label: "Frontend & Fullstack Web 🌐" }
+    { id: "mobile", label: "Mobile Apps 📱" }
   ];
 
   const projects = [
     {
-      id: 14,
-      category: "mobile",
-      title: "TradeTalk Real-Time Chat & Business App",
-      desc: "A feature-rich real-time communication platform built with React Native and Supabase backend. It features instant direct messaging, live online presence & typing indicators, voice note recording & audio playback, dynamic light/dark theme switching, full-text message search, push notifications with Firebase FCM/Expo, and user blocking & moderation workflows.",
-      img: tradetalk,
+      id: 16,
+      categories: ["flagship", "web", "backend", "mobile"],
+      isPrivate: true,
+      roleBadge: "Core Dev Team · Private",
+      title: "Qidvent — Multi-Platform ERP, POS & Inventory Suite",
+      desc: "Commercial multi-tenant, multi-branch inventory, warehouse, and POS platform built as a core member of the engineering team. Spans 35+ modular Node.js/Express & MySQL API domains alongside a React/Zustand web app, Electron Windows desktop installers, Capacitor Android/iOS mobile apps with Bluetooth LE receipt printing, and GitHub Actions CI/CD pipelines.",
+      highlights: [
+        "35+ modular Express.js & MySQL API domains covering multi-store/multi-branch stock transfers, warehouse locations, batch & serial tracking, Bill of Materials (BOM), landed cost accounting, B2B sales, POS payments, shifts, returns, delivery dispatch, remittances, subscriptions, developer API, and fine-grained RBAC.",
+        "Responsive React (Vite), Tailwind CSS, and Zustand frontend with real-time Recharts COGS/profit analytics and multi-payment POS workflows.",
+        "Hardened backend architecture using Zod schema validation, Helmet security headers, rate limiting, Winston structured logging, PDFKit receipt/invoice generation, Nodemailer alerts, and full activity audit logs.",
+        "Cross-platform packaging with Electron (NSIS & portable desktop builds), Capacitor Android/iOS apps with Bluetooth Low Energy (BLE) printer support, and automated GitHub Actions iOS build pipelines."
+      ],
+      privateNote: "Proprietary commercial platform under active team development. Source repository and internal endpoints are kept private; full architectural walkthrough available during interviews.",
+      img: qidvent_showcase,
       demoLink: null,
-      githubLink: "https://github.com/hayZedTech/TradeTalk",
-      languages: ["React Native", "Expo", "TypeScript", "Supabase", "Firebase FCM", "AsyncStorage", "Context API"]
+      githubLink: null,
+      languages: ["Node.js", "Express.js", "MySQL", "React", "Zustand", "Tailwind CSS", "Electron", "Capacitor BLE", "Zod", "Winston", "PDFKit", "GitHub Actions"]
     },
     {
-      id: 11,
-      category: "mobile",
-      title: "Personal Inventory",
-      desc: "A smart cloud-based pantry management system. It features a high-speed barcode scanner that integrates with the Open Food Facts API and a custom Appwrite backend. It includes intelligent 'already-in-stock' detection, automated expiry date tracking with urgent alerts, and real-time inventory synchronization across devices.",
-      img: personal_inventory,
+      id: 4,
+      categories: ["flagship", "web", "backend"],
+      isPrivate: true,
+      roleBadge: "Core Dev Team · Private",
+      title: "Qidaf — Multi-Vendor E-Commerce Marketplace & Mobile API",
+      desc: "Full-scale multi-vendor e-commerce ecosystem engineered as a core member of the development team using PHP and MySQL. Supports Customers, Vendors, Merchants, and Unified Admin RBAC, paired with a dedicated Mobile Companion REST API featuring refresh-token authentication, mobile-to-web SSO checkout, coupon fraud-alert analytics, Brevo mailing, and automated PDF invoicing.",
+      highlights: [
+        "Four-tier marketplace architecture (Customers, Vendors, Merchants, and Unified Admin RBAC) with complete order tracking, return/refund workflows, payment-failure recovery, ratings, content blog, and admin audit logs.",
+        "Dedicated Mobile Companion REST API implementing secure refresh-token rotation, mobile-to-web Single Sign-On (SSO) checkout handoff, and cross-device cart & wishlist synchronization.",
+        "Multi-vendor coupon engine equipped with automated fraud-alert monitoring and usage analytics.",
+        "Production backend services including Brevo transactional email integration, automated PDF invoice generation, device security tracking, and server-side PHP GD image resizing & watermarking."
+      ],
+      privateNote: "Proprietary commercial marketplace under active team development. Source repository and staging URLs are kept private; full architectural walkthrough available during interviews.",
+      img: qidaf_showcase,
       demoLink: null,
-      githubLink: "https://github.com/hayzedTech/Personal-Inventory",
-      languages: ["React Native", "Expo", "TypeScript", "Appwrite", "Barcode Scanner", "Context API"]
+      githubLink: null,
+      languages: ["PHP", "MySQL", "REST Mobile API", "Mobile-Web SSO", "Refresh Tokens", "Unified RBAC", "Brevo API", "PDF Invoicing", "PHP GD", "JavaScript", "Bootstrap"]
     },
     {
-      id: 10,
-      category: "mobile",
-      title: "Momentum Habit Tracker",
-      desc: "A high-performance mobile application designed for consistency. It features secure authentication, real-time data synchronization via Appwrite WebSockets, and dynamic progress analytics using interactive charts. Built with a focus on fluid UX and native performance.",
-      img: habit_tracker,
-      demoLink: null,
-      githubLink: "https://github.com/hayzedTech/Habit_Tracker_App",
-      languages: ["React Native", "Expo", "TypeScript", "Appwrite", "React Native Paper", "Chart Kit"]
-    },
-    {
-      id: 12,
-      category: "backend",
-      title: "Hayzed Blog API Engine",
-      desc: "A production-grade, highly secure backend infrastructure built using Django REST Framework. Features robust stateless JWT session management, custom object-level authorizations (IsAuthorOrReadOnly), optimized relational database processing eliminating N+1 queries, automated OpenAPI 3.0 specs with detailed interactive Swagger documentation routing, and Gunicorn web workers behind WhiteNoise compression utilities.",
-      img: hayzed_blog_api,
-      demoLink: null,
-      docsLink: "https://django-blog-cyxr.onrender.com/api/docs/swagger/",
-      githubLink: "https://github.com/hayZedTech/django-blog", 
-      languages: ["Python", "Django", "DRF", "PostgreSQL", "JWT Auth", "drf-spectacular", "Gunicorn", "WhiteNoise"]
+      id: 9,
+      categories: ["flagship", "web"],
+      title: "Stephotec Student & Institution Portal",
+      desc: "An enterprise-grade education management portal built with Next.js 16, React 19, Material-UI, and Tailwind CSS, powered by a high-performance Python & Django REST Framework backend with PostgreSQL. Features dynamic role-based dashboards (Admin & Student), advanced data grids for student records, interactive weekly timetable scheduling, course progress tracking, automated ID card & certificate generation (PDF/canvas), quiz player engine, and RESTful API integration with JWT session security.",
+      img: stephotec_portal,
+      demoLink: "https://stephotec-portal.vercel.app/",
+      docsLink: "/stephotec-api-docs.html",
+      docsLabel: "📖 API Specification",
+      githubLink: "https://github.com/hayZedTech/stephotec-portal",
+      languages: ["Next.js", "React", "Django (Backend)", "DRF", "PostgreSQL", "Material-UI", "Tailwind CSS", "Axios"]
     },
     {
       id: 13,
-      category: "backend",
+      categories: ["flagship", "backend"],
       title: "Multi-Tenant SaaS B2B Inventory API",
       desc: "An enterprise-grade headless commerce backend featuring strict row-level tenant isolation via thread-local middleware and a custom database query manager. Includes a high-concurrency order engine protected by PostgreSQL pessimistic locks (SELECT FOR UPDATE) to prevent race conditions, and an asynchronous processing tier using Celery and Redis to handle bulk CSV reporting and automated webhook dispatch systems.",
       img: multitenant_saas,
@@ -87,7 +97,7 @@ export const Projects = () => {
     },
     {
       id: 15,
-      category: "backend",
+      categories: ["flagship", "backend"],
       title: "Stephotec Student Management API",
       desc: "An enterprise-grade education management backend built using Django REST Framework and PostgreSQL. Features multi-course student enrollment pipelines, per-course auto-generated matriculation IDs, course history tracking, JWT authentication, and automated OpenAPI 3.0 specs. Includes standalone, read-only Redoc interactive documentation displaying 50+ endpoints, schemas, and request/response models in a Stripe-style 3-column layout without live database exposure.",
       img: stephotec_api_docs,
@@ -98,8 +108,49 @@ export const Projects = () => {
       languages: ["Python", "Django", "DRF", "PostgreSQL", "JWT Auth", "drf-spectacular", "OpenAPI 3.0", "Redoc"]
     },
     {
+      id: 14,
+      categories: ["flagship", "mobile"],
+      title: "TradeTalk Real-Time Chat & Business App",
+      desc: "A feature-rich real-time communication platform built with React Native and Supabase backend. It features instant direct messaging, live online presence & typing indicators, voice note recording & audio playback, dynamic light/dark theme switching, full-text message search, push notifications with Firebase FCM/Expo, and user blocking & moderation workflows.",
+      img: tradetalk,
+      demoLink: null,
+      githubLink: "https://github.com/hayZedTech/TradeTalk",
+      languages: ["React Native", "Expo", "TypeScript", "Supabase", "Firebase FCM", "AsyncStorage", "Context API"]
+    },
+    {
+      id: 11,
+      categories: ["mobile"],
+      title: "Personal Inventory",
+      desc: "A smart cloud-based pantry management system. It features a high-speed barcode scanner that integrates with the Open Food Facts API and a custom Appwrite backend. It includes intelligent 'already-in-stock' detection, automated expiry date tracking with urgent alerts, and real-time inventory synchronization across devices.",
+      img: personal_inventory,
+      demoLink: null,
+      githubLink: "https://github.com/hayzedTech/Personal-Inventory",
+      languages: ["React Native", "Expo", "TypeScript", "Appwrite", "Barcode Scanner", "Context API"]
+    },
+    {
+      id: 10,
+      categories: ["mobile"],
+      title: "Momentum Habit Tracker",
+      desc: "A high-performance mobile application designed for consistency. It features secure authentication, real-time data synchronization via Appwrite WebSockets, and dynamic progress analytics using interactive charts. Built with a focus on fluid UX and native performance.",
+      img: habit_tracker,
+      demoLink: null,
+      githubLink: "https://github.com/hayzedTech/Habit_Tracker_App",
+      languages: ["React Native", "Expo", "TypeScript", "Appwrite", "React Native Paper", "Chart Kit"]
+    },
+    {
+      id: 12,
+      categories: ["backend"],
+      title: "Hayzed Blog API Engine",
+      desc: "A production-grade, highly secure backend infrastructure built using Django REST Framework. Features robust stateless JWT session management, custom object-level authorizations (IsAuthorOrReadOnly), optimized relational database processing eliminating N+1 queries, automated OpenAPI 3.0 specs with detailed interactive Swagger documentation routing, and Gunicorn web workers behind WhiteNoise compression utilities.",
+      img: hayzed_blog_api,
+      demoLink: null,
+      docsLink: "https://django-blog-cyxr.onrender.com/api/docs/swagger/",
+      githubLink: "https://github.com/hayZedTech/django-blog", 
+      languages: ["Python", "Django", "DRF", "PostgreSQL", "JWT Auth", "drf-spectacular", "Gunicorn", "WhiteNoise"]
+    },
+    {
       id: 1,
-      category: "web",
+      categories: ["web"],
       title: "Real-Time Chat Application",
       desc: "A lightweight and fully featured real-time chat application built with React for the frontend, Node.js + Express for the backend, and PostgreSQL for data storage. It includes features such as real-time messaging with Socket.IO (both public and private), optimistic UI updates for instant feedback, message delivery and read receipts, inline reply and message editing/deleting, emoji reactions, file and image uploads with previews and progress tracking, and voice note recording and playback.",
       img: chat_img,
@@ -109,7 +160,7 @@ export const Projects = () => {
     },
     {
       id: 2,
-      category: "web",
+      categories: ["web"],
       title: "Expense Management Dashboard",
       desc: "A responsive expense tracking dashboard built with React, TypeScript, and Supabase. Features include CRUD operations for budgets and expenses, category-based charts using Recharts, and smooth UI interactions with Framer Motion and SweetAlert2.",
       img: expenses,
@@ -118,38 +169,8 @@ export const Projects = () => {
       languages: ["React", "TypeScript", "Supabase", "Recharts", "Framer Motion", "SweetAlert2", "Tailwind CSS", "Zustand"]
     },
     {
-      id: 3,
-      category: "web",
-      title: "Computer Based Testing (CBT) Portal",
-      desc: "A full-featured Computer Based Testing (CBT) platform built with PHP and Supabase PostgreSQL. Features include secure candidate authentication, server-anchored anti-cheat countdown timers, question navigation matrix, and an automated grading engine supporting official WAEC, NECO, and JAMB standards across 18 subjects with instant score analytics and step-by-step answer explanations.",
-      img: cbt_image,
-      demoLink: "https://hayzed-exam.onrender.com",
-      githubLink: "https://github.com/hayZedTech/hayzed-exam",
-      languages: ["PHP", "PostgreSQL", "Supabase", "JavaScript", "JQuery", "Bootstrap", "Docker", "REST API"]
-    },
-    {
-      id: 4,
-      category: "web",
-      title: "E-Commerce Digital Storefront",
-      desc: "A fully functional ecommerce website where users can browse products, add to cart, and purchase online. Built with PHP and MySQL for backend, Bootstrap and jQuery for frontend interactivity.",
-      img: ecommerce,
-      demoLink: "https://qidaf.com",
-      githubLink: "https://github.com/hayZedTech",
-      languages: ["PHP", "MySQL", "JavaScript", "JQuery", "Bootstrap"]
-    },
-    {
-      id: 5,
-      category: "web",
-      title: "Dynamic Content Blog Platform",
-      desc: "A dynamic blog platform allowing users to read and interact with published articles. Developed using PHP and MySQL for backend content management, Bootstrap for design, and jQuery + JavaScript for interactivity.",
-      img: blog,
-      demoLink: "https://qidaf.com/qidaf_blog/index.php",
-      githubLink: "https://github.com/hayZedTech",
-      languages: ["PHP", "MySQL", "JavaScript", "JQuery", "Bootstrap"]
-    },
-    {
       id: 6,
-      category: "web",
+      categories: ["web"],
       title: "Multi-Tenant SaaS Billing System",
       desc: "Developed a full-featured multi-tenant SaaS dashboard with subscription management and Stripe integration. Implements role-based access control, real-time project management, and secure API endpoints.",
       img: stripe_dashboard,
@@ -158,8 +179,18 @@ export const Projects = () => {
       languages: ["React", "Node.js", "Express.js", "PostgreSQL", "Stripe API", "Bootstrap"]
     },
     {
+      id: 3,
+      categories: ["web", "backend"],
+      title: "Computer Based Testing (CBT) Portal",
+      desc: "A full-featured Computer Based Testing (CBT) platform built with PHP and Supabase PostgreSQL. Features include secure candidate authentication, server-anchored anti-cheat countdown timers, question navigation matrix, and an automated grading engine supporting official WAEC, NECO, and JAMB standards across 18 subjects with instant score analytics and step-by-step answer explanations.",
+      img: cbt_image,
+      demoLink: "https://hayzed-exam.onrender.com",
+      githubLink: "https://github.com/hayZedTech/hayzed-exam",
+      languages: ["PHP", "PostgreSQL", "Supabase", "JavaScript", "Bootstrap", "Docker", "REST API"]
+    },
+    {
       id: 7,
-      category: "web",
+      categories: ["web"],
       title: "Realtime Vibestream App",
       desc: "A real-time social media platform with private and group chat, instant notifications, and conversation management. Integrated Socket.io for real-time messaging and MongoDB for scalable data storage.",
       img: vibestream,
@@ -169,25 +200,13 @@ export const Projects = () => {
     },
     {
       id: 8,
-      category: "web",
+      categories: ["web"],
       title: "Elite Award Nomination System",
       desc: "A sophisticated real-time voting platform featuring a secure administrative dashboard, live result tallying with automated tie-detection, and a high-fidelity 'glowing' light UI designed for prestigious ceremonies.",
       img: award,
       demoLink: "https://awards-theta-eight.vercel.app/",
       githubLink: "https://github.com/hayZedTech/awards",
       languages: ["React", "Supabase", "Tailwind CSS", "Lucide React", "SweetAlert2"]
-    },
-    {
-      id: 9,
-      category: "web",
-      title: "Stephotec Student & Institution Portal",
-      desc: "An enterprise-grade education management portal built with Next.js 16, React 19, Material-UI, and Tailwind CSS, powered by a high-performance Python & Django REST Framework backend with PostgreSQL. Features dynamic role-based dashboards (Admin & Student), advanced data grids for student records, interactive weekly timetable scheduling, course progress tracking, automated ID card & certificate generation (PDF/canvas), quiz player engine, and RESTful API integration with JWT session security.",
-      img: stephotec_portal,
-      demoLink: "https://stephotec-portal.vercel.app/",
-      docsLink: "/stephotec-api-docs.html",
-      docsLabel: "📖 API Specification",
-      githubLink: "https://github.com/hayZedTech/stephotec-portal",
-      languages: ["Next.js", "React", "Django (Backend)", "DRF", "PostgreSQL", "Material-UI", "Tailwind CSS", "Axios"]
     }
   ];
 
@@ -196,7 +215,7 @@ export const Projects = () => {
     setShowModal(true);
   };
 
-  const filteredProjects = projects.filter((p) => p.category === activeTab);
+  const filteredProjects = projects.filter((p) => p.categories.includes(activeTab));
 
   return (
     <>
@@ -218,7 +237,7 @@ export const Projects = () => {
                 style={{ height: "4px", width: "60px" }}
               ></span>
             </h2>
-            <p className="text-muted mt-2">Explore targeted engineering builds sorted by platform domains</p>
+            <p className="text-muted mt-2">Explore flagship team systems and public engineering builds across web, backend, and mobile</p>
           </div>
 
           {/* Navigation Category Tabs */}
@@ -246,7 +265,7 @@ export const Projects = () => {
           <motion.div layout className="row g-4 justify-content-center">
             <AnimatePresence mode="popLayout">
               {filteredProjects.map((project) => (
-                <div key={project.id} className="col-12 col-md-6 col-lg-4 d-flex">
+                <div key={`${activeTab}-${project.id}`} className="col-12 col-md-6 col-lg-4 d-flex">
                   <motion.div
                     layout
                     initial={{ opacity: 0, scale: 0.95 }}
@@ -256,13 +275,13 @@ export const Projects = () => {
                     className="card border w-100 h-100 flex-column overflow-hidden bg-white custom-project-card"
                     style={{ 
                       borderRadius: "16px", 
-                      borderColor: "#e2e8f0",
+                      borderColor: project.isPrivate ? "#bae6fd" : "#e2e8f0",
                       boxShadow: "0 4px 20px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04)"
                     }}
                     whileHover={{ 
                       y: -6, 
                       boxShadow: "0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.04)",
-                      borderColor: "#cbd5e1",
+                      borderColor: project.isPrivate ? "#38bdf8" : "#cbd5e1",
                       transition: { duration: 0.2 } 
                     }}
                   >
@@ -281,9 +300,15 @@ export const Projects = () => {
                         onMouseLeave={(e) => { e.currentTarget.style.transform = "scale(1)"; }}
                       />
                       <div className="position-absolute top-0 end-0 m-3">
-                        <span className="badge bg-dark bg-opacity-75 backdrop-blur px-3 py-1.5 rounded-pill small fw-semibold">
-                          ID: #{project.id}
-                        </span>
+                        {project.isPrivate ? (
+                          <span className="badge bg-dark bg-opacity-85 backdrop-blur border border-info border-opacity-50 text-info px-3 py-1.5 rounded-pill small fw-semibold">
+                            🔒 Private · In Dev
+                          </span>
+                        ) : (
+                          <span className="badge bg-dark bg-opacity-75 backdrop-blur px-3 py-1.5 rounded-pill small fw-semibold">
+                            ID: #{project.id}
+                          </span>
+                        )}
                       </div>
                     </div>
 
@@ -297,8 +322,8 @@ export const Projects = () => {
                         {project.title}
                       </h5>
                       <p className="card-text text-secondary small flex-grow-1 mb-4 line-clamp-3">
-                        {project.desc.length > 140
-                          ? project.desc.slice(0, 140) + "..."
+                        {project.desc.length > 145
+                          ? project.desc.slice(0, 145) + "..."
                           : project.desc}
                       </p>
 
@@ -316,9 +341,26 @@ export const Projects = () => {
                         )}
                       </div>
 
-                      {/* Direct Action Buttons matching requested design */}
+                      {/* Direct Action Buttons */}
                       <div className="mt-auto pt-3 border-top d-flex align-items-center gap-2 flex-wrap">
-                        {project.demoLink && (
+                        {project.isPrivate && (
+                          <span
+                            className="badge d-inline-flex align-items-center fw-semibold"
+                            style={{
+                              backgroundColor: "#f0f9ff",
+                              color: "#0369a1",
+                              border: "1px solid #bae6fd",
+                              borderRadius: "8px",
+                              padding: "7px 12px",
+                              fontSize: "0.8rem"
+                            }}
+                            title="Proprietary project in active development"
+                          >
+                            🔒 {project.roleBadge || "Proprietary · Private"}
+                          </span>
+                        )}
+
+                        {!project.isPrivate && project.demoLink && (
                           <a
                             href={project.demoLink}
                             target="_blank"
@@ -353,7 +395,7 @@ export const Projects = () => {
                           </a>
                         )}
 
-                        {!project.demoLink && project.docsLink && (
+                        {!project.isPrivate && !project.demoLink && project.docsLink && (
                           <a
                             href={project.docsLink}
                             target="_blank"
@@ -388,7 +430,7 @@ export const Projects = () => {
                           </a>
                         )}
 
-                        {project.githubLink && (
+                        {!project.isPrivate && project.githubLink && (
                           <a
                             href={project.githubLink}
                             target="_blank"
@@ -448,7 +490,7 @@ export const Projects = () => {
                           }}
                           title="View System Details and Architecture"
                         >
-                          <span>Details</span>
+                          <span>{project.isPrivate ? "Architecture" : "Details"}</span>
                         </button>
                       </div>
                     </div>
@@ -465,8 +507,13 @@ export const Projects = () => {
         {selectedProject && (
           <>
             <Modal.Header closeButton className="border-0 pb-0">
-              <Modal.Title className="fw-bold text-dark px-2 pt-2">
-                {selectedProject.title}
+              <Modal.Title className="fw-bold text-dark px-2 pt-2 d-flex align-items-center flex-wrap gap-2">
+                <span>{selectedProject.title}</span>
+                {selectedProject.isPrivate && (
+                  <span className="badge bg-info bg-opacity-10 text-primary border border-info border-opacity-25 px-2.5 py-1 fs-6 fw-semibold rounded-pill">
+                    🔒 {selectedProject.roleBadge || "Proprietary · Private"}
+                  </span>
+                )}
               </Modal.Title>
             </Modal.Header>
             <Modal.Body className="p-4">
@@ -481,6 +528,17 @@ export const Projects = () => {
               
               <h6 className="text-muted text-uppercase tracking-wider fw-bold mb-2">Project Overview</h6>
               <p className="text-dark lh-base fs-6 mb-4">{selectedProject.desc}</p>
+
+              {selectedProject.highlights && selectedProject.highlights.length > 0 && (
+                <>
+                  <h6 className="text-muted text-uppercase tracking-wider fw-bold mb-2">Key Engineering Contributions</h6>
+                  <ul className="text-dark lh-base small mb-4 ps-3">
+                    {selectedProject.highlights.map((item, i) => (
+                      <li key={i} className="mb-2">{item}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
               
               <hr className="my-4 text-muted" />
               
@@ -494,35 +552,43 @@ export const Projects = () => {
               </div>
             </Modal.Body>
             <Modal.Footer className="border-0 p-4 pt-0 d-flex flex-wrap gap-2">
-              {selectedProject.demoLink && (
-                <a
-                  href={selectedProject.demoLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-info flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-dark"
-                >
-                  🚀 Launch Live App
-                </a>
-              )}
-              {selectedProject.docsLink && (
-                <a
-                  href={selectedProject.docsLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-outline-dark flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-dark"
-                >
-                  {selectedProject.docsLabel || "📄 Swagger API Docs"}
-                </a>
-              )}
-              {selectedProject.githubLink && (
-                <a
-                  href={selectedProject.githubLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-dark flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-white"
-                >
-                  📂 View Source Code
-                </a>
+              {selectedProject.isPrivate ? (
+                <div className="w-100 p-3 rounded-3 bg-light border text-secondary small">
+                  🔒 {selectedProject.privateNote}
+                </div>
+              ) : (
+                <>
+                  {selectedProject.demoLink && (
+                    <a
+                      href={selectedProject.demoLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-info flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-dark"
+                    >
+                      🚀 Launch Live App
+                    </a>
+                  )}
+                  {selectedProject.docsLink && (
+                    <a
+                      href={selectedProject.docsLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-outline-dark flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-dark"
+                    >
+                      {selectedProject.docsLabel || "📄 Swagger API Docs"}
+                    </a>
+                  )}
+                  {selectedProject.githubLink && (
+                    <a
+                      href={selectedProject.githubLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-dark flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-white"
+                    >
+                      📂 View Source Code
+                    </a>
+                  )}
+                </>
               )}
             </Modal.Footer>
           </>
