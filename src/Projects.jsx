@@ -87,12 +87,12 @@ export const Projects = () => {
       id: 13,
       categories: ["backend"],
       title: "Multi-Tenant SaaS B2B Inventory API",
-      desc: "An enterprise-grade headless commerce backend featuring strict row-level tenant isolation via thread-local middleware and a custom database query manager. Includes a high-concurrency order engine protected by PostgreSQL pessimistic locks (SELECT FOR UPDATE) to prevent race conditions, and an asynchronous processing tier using Celery and Redis to handle bulk CSV reporting and automated webhook dispatch systems.",
+      desc: "An enterprise-grade headless commerce backend featuring strict row-level tenant isolation via thread-local middleware and a custom database query manager. Includes a high-concurrency order engine protected by PostgreSQL pessimistic locks (SELECT FOR UPDATE) to prevent race conditions, and an asynchronous Celery/Redis tier that uploads bulk CSV reports to private AWS S3 (boto3, AES-256 encryption, time-limited presigned URLs) and dispatches automated webhooks.",
       img: multitenant_saas,
       demoLink: null,
       docsLink: "https://multitenant-saas-byx3.onrender.com/api/v1/docs/",
       githubLink: "https://github.com/hayZedTech/multitenant-saas",
-      languages: ["Python", "Django", "DRF", "PostgreSQL", "Celery", "Redis", "JWT Auth", "drf-spectacular"]
+      languages: ["Python", "Django", "DRF", "PostgreSQL", "AWS S3 (boto3)", "Celery", "Redis", "JWT Auth", "drf-spectacular"]
     },
     {
       id: 15,

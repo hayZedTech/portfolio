@@ -31,6 +31,7 @@ export const Skills = () => {
         { name: "MongoDB & Redis", icon: "/icons/mongodb.png" },
         { name: "Celery Async Workers", icon: "/icons/node.png" },
         { name: "Supabase, Appwrite & Firebase FCM", icon: "/icons/deploy.png" },
+        { name: "AWS S3 (boto3 & Presigned URLs)", icon: "/icons/deploy.png" },
         { name: "Docker & GitHub Actions (CI/CD)", icon: "/icons/git.png" },
         { name: "Render & Vercel Deployment", icon: "/icons/deploy.png" }
       ]
