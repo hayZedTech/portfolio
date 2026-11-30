@@ -20,6 +20,7 @@ import stephotec_api_docs from "./Images/stephotec_api_docs.jpg";
 import stephotec_portal from "./Images/stephotec_portal.png";
 import qidvent_showcase from "./Images/qidvent_showcase.png";
 import qidaf_showcase from "./Images/qidaf_showcase.png";
+import supportflow_ai from "./Images/supportflow_ai.png";
 
 export const Projects = () => {
   const [showModal, setShowModal] = useState(false);
@@ -70,6 +71,22 @@ export const Projects = () => {
       demoLink: null,
       githubLink: null,
       languages: ["PHP", "MySQL", "REST Mobile API", "Mobile-Web SSO", "Refresh Tokens", "Unified RBAC", "Brevo API", "PDF Invoicing", "PHP GD", "JavaScript", "Bootstrap"]
+    },
+    {
+      id: 17,
+      categories: ["backend", "web"],
+      title: "SupportFlow AI — Triage, RAG & Agent Automation API",
+      desc: "An async Python & FastAPI AI microservice combining Pydantic-enforced structured ticket triage, a grounded RAG document Q&A engine (Gemini embeddings + cosine similarity with anti-hallucination guardrails), an AI Agent with automatic Python tool/function calling for live order lookups, automated mocked Pytest suites, and visual n8n webhook escalation workflows.",
+      highlights: [
+        "POST /api/v1/triage: Forces Gemini to return validated Pydantic JSON (category, urgency, summary, requires_escalation) off the main event loop via asyncio.to_thread() for automated escalation.",
+        "POST /api/v1/ask (RAG): Generates semantic embeddings (gemini-embedding-001), ranks policy chunks with cosine similarity, and grounds answers strictly in retrieved context to block hallucinations.",
+        "POST /api/v1/agent: Equips Gemini with typed Python tool functions (check_order_status) so the model decides when to call live backend code vs. answer directly.",
+        "Visual n8n Workflow Automation & Pytest: Connected n8n (Webhook → HTTP Request → IF auto_escalated → Escalation/Normal routing) and added mocked FastAPI TestClient Pytest suites."
+      ],
+      img: supportflow_ai,
+      demoLink: null,
+      githubLink: "https://github.com/hayZedTech/supportflow-ai-api",
+      languages: ["Python", "FastAPI", "Gemini API", "Pydantic", "RAG & Embeddings", "AI Agents", "n8n", "Pytest"]
     },
     {
       id: 9,

@@ -25,7 +25,7 @@ export const Skills = () => {
       description: "Engineering high-concurrency APIs, multi-tenant SQL schemas, and async processing tiers.",
       skills: [
         { name: "Node.js & Express.js", icon: "/icons/node.png" },
-        { name: "Python / Django & DRF", icon: "/icons/python.png" },
+        { name: "Python / Django, DRF & FastAPI", icon: "/icons/python.png" },
         { name: "PHP (Multi-Vendor & APIs)", icon: "/icons/php1.png" },
         { name: "PostgreSQL & MySQL", icon: "/icons/sql.png" },
         { name: "MongoDB & Redis", icon: "/icons/mongodb.png" },
@@ -45,6 +45,8 @@ export const Skills = () => {
         { name: "Pessimistic Locking (SELECT FOR UPDATE)", icon: "/icons/sql.png" },
         { name: "Stateless JWT, SSO & Refresh Tokens", icon: "/icons/git.png" },
         { name: "Fine-Grained RBAC & Audit Logs", icon: "/icons/git.png" },
+        { name: "AI / LLM APIs, RAG & Tool Agents", icon: "/icons/deploy.png" },
+        { name: "n8n Workflow Automation & Webhooks", icon: "/icons/socketio.png" },
         { name: "OpenAPI 3.0 (Swagger / Redoc)", icon: "/icons/deploy.png" },
         { name: "Socket.IO & WebSockets", icon: "/icons/socketio.png" },
         { name: "Zod, Pytest, Winston & Helmet", icon: "/icons/js1.png" },
