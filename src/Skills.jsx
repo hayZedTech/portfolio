@@ -27,7 +27,7 @@ export const Skills = () => {
         { name: "Node.js & Express.js", icon: "/icons/node.png" },
         { name: "Python / Django, DRF & FastAPI", icon: "/icons/python.png" },
         { name: "PHP (Multi-Vendor & APIs)", icon: "/icons/php1.png" },
-        { name: "PostgreSQL & MySQL", icon: "/icons/sql.png" },
+        { name: "PostgreSQL (pgvector) & MySQL", icon: "/icons/sql.png" },
         { name: "MongoDB & Redis", icon: "/icons/mongodb.png" },
         { name: "Celery Async Workers", icon: "/icons/node.png" },
         { name: "Supabase, Appwrite & Firebase FCM", icon: "/icons/deploy.png" },
