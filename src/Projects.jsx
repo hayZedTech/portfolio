@@ -47,7 +47,7 @@ export const Projects = () => {
         "Hardened backend architecture using Zod schema validation, Helmet security headers, rate limiting, Winston structured logging, PDFKit receipt/invoice generation, Nodemailer alerts, and full activity audit logs.",
         "Cross-platform packaging with Electron (NSIS & portable desktop builds), Capacitor Android/iOS apps with Bluetooth Low Energy (BLE) printer support, and automated GitHub Actions iOS build pipelines."
       ],
-      privateNote: "Proprietary commercial platform under active team development. Source repository and internal endpoints are kept private; full architectural walkthrough available during interviews.",
+      privateNote: "Proprietary commercial platform (Contract / Core Team Delivery). Source repository and internal endpoints are kept private; full architectural walkthrough available during interviews.",
       img: qidvent_showcase,
       demoLink: null,
       githubLink: null,
@@ -66,7 +66,7 @@ export const Projects = () => {
         "Multi-vendor coupon engine equipped with automated fraud-alert monitoring and usage analytics.",
         "Production backend services including Brevo transactional email integration, automated PDF invoice generation, device security tracking, and server-side PHP GD image resizing & watermarking."
       ],
-      privateNote: "Proprietary commercial marketplace under active team development. Source repository and staging URLs are kept private; full architectural walkthrough available during interviews.",
+      privateNote: "Proprietary commercial marketplace (Contract / Core Team Delivery). Source repository and staging URLs are kept private; full architectural walkthrough available during interviews.",
       img: qidaf_showcase,
       demoLink: null,
       githubLink: null,
@@ -372,7 +372,7 @@ export const Projects = () => {
                               padding: "7px 12px",
                               fontSize: "0.8rem"
                             }}
-                            title="Proprietary project in active development"
+                            title="Proprietary project (Contract / Core Team Delivery)"
                           >
                             🔒 {project.roleBadge || "Proprietary · Private"}
                           </span>

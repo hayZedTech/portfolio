@@ -48,9 +48,9 @@ export const About = () => {
         >
           <div className="row align-items-center">
             <div className="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
-              <span className="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold mb-2">FULL-STACK ENGINEER &amp; MENTOR · 4+ YRS</span>
+              <span className="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold mb-2">FULL-STACK ENGINEER · 4+ YRS · AVAILABLE IMMEDIATELY</span>
               <h3 className="text-dark fw-bold display-6">Azeez Ololade <span className="text-info fs-4 fw-medium">(hayZed)</span></h3>
-              <p className="text-muted mb-1">Stephotec Computer Technologies Ltd (2022 – Present)</p>
+              <p className="text-muted mb-1">Technical Consultant (Contract / Part-Time) · Stephotec Computer Technologies Ltd (2022 – Present)</p>
               <p className="text-secondary small mb-0">B.Sc. Computer Science (Ongoing) · University of the People</p>
             </div>
             <div className="col-lg-8 border-start-lg">

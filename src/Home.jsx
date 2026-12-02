@@ -132,7 +132,7 @@ export const Home = () => {
                 </motion.h1>
                 
                 <motion.h3 variants={itemVariants} className="text-muted fw-semibold fs-3 mb-4">
-                  Full-Stack Software Engineer & Mentor (4+ Years)
+                  Full-Stack Software Engineer (4+ Years) · Available Immediately
                 </motion.h3>
                 
                 <motion.p 

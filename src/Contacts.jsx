@@ -29,7 +29,7 @@ export const Contacts = () => {
               style={{ height: "4px", width: "60px" }}
             ></span>
           </h2>
-          <p className="text-muted mt-2">Available for collaborations, full-time engineering placements, or technical consultations</p>
+          <p className="text-muted mt-2">Available immediately for full-time engineering roles (Remote &amp; Lagos), collaborations, or technical consultations</p>
         </div>
 
         {/* Dual Pillar Interface Grid */}
