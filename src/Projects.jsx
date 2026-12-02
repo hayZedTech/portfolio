@@ -84,7 +84,9 @@ export const Projects = () => {
         "4-Tab Next.js + Tailwind Dashboard & Pytest: Clean dark-mode React/Next.js frontend consuming all 4 AI modes with live similarity badges and mocked FastAPI TestClient Pytest suites."
       ],
       img: supportflow_ai,
-      demoLink: null,
+      demoLink: "https://frontend-six-iota-52.vercel.app",
+      docsLink: "https://supportflow-ai-api-xrha.onrender.com/docs",
+      docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/supportflow-ai-api",
       languages: ["Python", "FastAPI", "Next.js", "PostgreSQL pgvector", "Gemini API", "Hybrid RAG", "SSE Streaming", "AI Agents", "n8n", "Pytest"]
     },
