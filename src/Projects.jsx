@@ -21,6 +21,7 @@ import stephotec_portal from "./Images/stephotec_portal.png";
 import qidvent_showcase from "./Images/qidvent_showcase.png";
 import qidaf_showcase from "./Images/qidaf_showcase.png";
 import supportflow_ai from "./Images/supportflow_ai.png";
+import whatsflow_ai from "./Images/whatsflow_ai.jpg";
 
 export const Projects = () => {
   const [showModal, setShowModal] = useState(false);
@@ -84,11 +85,29 @@ export const Projects = () => {
         "4-Tab Next.js + Tailwind Dashboard & Pytest: Clean dark-mode React/Next.js frontend consuming all 4 AI modes with live similarity badges and mocked FastAPI TestClient Pytest suites."
       ],
       img: supportflow_ai,
-      demoLink: "https://frontend-six-iota-52.vercel.app",
+      demoLink: "https://supportflow-ai-app.vercel.app",
       docsLink: "https://supportflow-ai-api-xrha.onrender.com/docs",
       docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/supportflow-ai-api",
       languages: ["Python", "FastAPI", "Next.js", "PostgreSQL pgvector", "Gemini API", "Hybrid RAG", "SSE Streaming", "AI Agents", "n8n", "Pytest"]
+    },
+    {
+      id: 18,
+      categories: ["web", "backend"],
+      title: "WhatsFlow AI: Multi-Tenant WhatsApp Sales & Order Platform",
+      desc: "Production multi-tenant WhatsApp AI sales assistant built with FastAPI, Next.js (TypeScript/Tailwind), Supabase PostgreSQL (pgvector), Gemini API, Meta WhatsApp Business Cloud API, and Paystack. Onboards multiple SME businesses on one backend with isolated PDF/text catalog Hybrid Search, per-customer chat memory, duplicate-guarded automatic order capture, HMAC-SHA512 verified Paystack auto-paid webhooks, human takeover, and customizable AI tones.",
+      highlights: [
+        "Multi-Tenant Hybrid RAG Catalog (pgvector + tsvector): Each onboarded business uploads PDF or plain-text price lists strictly isolated by business_id with idempotent re-uploads and PostgreSQL Hybrid Search.",
+        "Smart Sales Agent with Memory & Duplicate Guard: Remembers per-phone chat history and existing customer orders, automatically captures confirmed orders into PostgreSQL, and blocks duplicate orders within a 10-minute window.",
+        "Meta WhatsApp Cloud API & Paystack Auto-Paid Webhooks: Verifies Meta webhooks (/webhook/whatsapp) and HMAC-SHA512 signed Paystack charge.success events (/webhook/paystack) to automatically mark orders paid and send WhatsApp receipts.",
+        "Mobile-First SaaS Dashboard & 7/7 Pytest Suite: Features live KPIs, customer inbox search, human takeover replies, searchable SME industry onboarding, 3-tier mobile cards with pagination, CSV export, and 7 automated Pytest tests."
+      ],
+      img: whatsflow_ai,
+      demoLink: "https://whatsflow-ai-auto.vercel.app",
+      docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
+      docsLabel: "📄 Swagger API Docs",
+      githubLink: "https://github.com/hayZedTech/whatsflow-ai",
+      languages: ["Python", "FastAPI", "Next.js", "TypeScript", "PostgreSQL pgvector", "Gemini API", "Paystack Webhooks", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
     },
     {
       id: 9,
