@@ -104,7 +104,7 @@ export const Projects = () => {
         "Dual-Mode Server-Side Security & 17/17 Pytest Suite: Separates an isolated Public Demo Sandbox (zero access to private DB, CVs, or Gmail) from Owner Mode unlocked via constant-time passcode verification and HMAC-SHA256 Bearer tokens."
       ],
       img: pitchflow_ai,
-      demoLink: "https://pitchflow-ai-s.vercel.app",
+      demoLink: "https://pitchflow-ai-auto.vercel.app",
       docsLink: "https://pitchflow-ai-gkyp.onrender.com/docs",
       docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/pitchflow-ai",
