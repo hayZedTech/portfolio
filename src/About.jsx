@@ -3,14 +3,19 @@ import { motion } from "framer-motion";
 export const About = () => {
   const engineeringPillars = [
     {
+      title: "Applied AI & Automation Engineering 🤖",
+      desc: "Building production LLM agents, pgvector Hybrid Search RAG pipelines, structured Pydantic extraction, multi-model failover systems, and human-in-the-loop automation workflows across WhatsApp, email (SMTP/IMAP), and n8n.",
+      tech: ["Google Gemini / LLM APIs", "AI Agents & Tool Calling", "Hybrid RAG (pgvector)", "FastAPI", "Prompt Guardrails", "n8n Automation"]
+    },
+    {
       title: "Frontend & Desktop Systems 🌐",
       desc: "Crafting responsive, high-performance interfaces and desktop suites using React, Next.js (SSR), TypeScript, Zustand, Tailwind CSS, Material UI, and Electron. Focused on clean component architecture, analytics visualizations, and smooth user workflows.",
       tech: ["React / Next.js", "TypeScript", "Zustand", "Tailwind CSS", "Material UI", "Electron"]
     },
     {
       title: "Backend & Multi-Tenant Engines ⚙️",
-      desc: "Architecting secure, high-concurrency server infrastructures across Node.js/Express, Python/Django (DRF), and PHP with PostgreSQL, MySQL, and Redis. Experienced in row-level tenant isolation, pessimistic locking (SELECT FOR UPDATE), Celery workers, SSO/JWT auth, RBAC, and OpenAPI 3.0 docs.",
-      tech: ["Node.js / Express", "Python / Django DRF", "PHP", "PostgreSQL & MySQL", "Redis & Celery", "Docker"]
+      desc: "Architecting secure, high-concurrency server infrastructures across Python (FastAPI & Django DRF), Node.js/Express, and PHP with PostgreSQL, MySQL, and Redis. Experienced in row-level tenant isolation, pessimistic locking (SELECT FOR UPDATE), Celery workers, HMAC/JWT auth, RBAC, and OpenAPI 3.0 docs.",
+      tech: ["Python (FastAPI & Django)", "Node.js / Express", "PHP", "PostgreSQL & MySQL", "Redis & Celery", "Docker"]
     },
     {
       title: "Mobile & Hardware Integration 📱",
@@ -32,7 +37,7 @@ export const About = () => {
               style={{ height: "4px", width: "60px" }}
             ></span>
           </h2>
-          <p className="text-muted mt-2">4+ years bridging high-concurrency backend architecture with fluid web, desktop, and mobile experiences</p>
+          <p className="text-muted mt-2">4+ years combining applied AI engineering with high-concurrency backends and fluid web, desktop, and mobile products</p>
         </div>
 
         {/* Core Professional Manifesto Box */}
@@ -48,27 +53,27 @@ export const About = () => {
         >
           <div className="row align-items-center">
             <div className="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
-              <span className="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold mb-2">FULL-STACK ENGINEER · 4+ YRS · AVAILABLE IMMEDIATELY</span>
+              <span className="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold mb-2">FULL-STACK DEVELOPER &amp; AI ENGINEER · 4+ YRS</span>
               <h3 className="text-dark fw-bold display-6">Azeez Ololade <span className="text-info fs-4 fw-medium">(hayZed)</span></h3>
-              <p className="text-muted mb-1">Technical Consultant (Contract / Part-Time) · Stephotec Computer Technologies Ltd (2022 – Present)</p>
-              <p className="text-secondary small mb-0">B.Sc. Computer Science (Ongoing) · University of the People</p>
+              <p className="text-muted mb-1 fw-semibold">Applied AI Systems · LLM Agents, Hybrid RAG &amp; Workflow Automation</p>
+              <p className="text-secondary small mb-0">Full-Stack Delivery · Multi-Tenant APIs, Web, Desktop &amp; Mobile Platforms</p>
             </div>
             <div className="col-lg-8 border-start-lg">
               <p className="text-secondary fs-5 lh-base mb-0 ps-lg-4">
-                I architect and ship production software across the full stack—from multi-tenant ERP/POS backends and 
-                multi-vendor marketplaces in Node.js, Python/Django, PHP, PostgreSQL, and MySQL to responsive React/Next.js 
-                platforms, Electron desktop apps, and cross-platform mobile experiences. As a core team contributor and 
-                technical mentor, I prioritize defensive security, query performance, clean OpenAPI documentation, and 
-                reliable delivery.
+                I work at the intersection of full-stack engineering and applied AI, designing and shipping production
+                software end-to-end. On the AI side, I build autonomous agents, pgvector Hybrid RAG pipelines, and
+                human-in-the-loop automation tools (PitchFlow AI, WhatsFlow AI, SupportFlow AI). On the full-stack side,
+                I architect multi-tenant ERP/POS backends, marketplaces, and cross-platform web, desktop, and mobile
+                systems in Python (FastAPI/Django), Node.js, React/Next.js, TypeScript, and PostgreSQL.
               </p>
             </div>
           </div>
         </motion.div>
 
-        {/* Three Engineering Pillars Grid */}
+        {/* Four Engineering Pillars Grid */}
         <div className="row g-4">
           {engineeringPillars.map((pillar, idx) => (
-            <div key={idx} className="col-12 col-lg-4 d-flex">
+            <div key={idx} className="col-12 col-lg-6 d-flex">
               <motion.div
                 initial={{ opacity: 0, y: 15 }}
                 whileInView={{ opacity: 1, y: 0 }}

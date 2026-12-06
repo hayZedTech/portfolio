@@ -132,7 +132,7 @@ export const Home = () => {
                 </motion.h1>
                 
                 <motion.h3 variants={itemVariants} className="text-muted fw-semibold fs-3 mb-4">
-                  Full-Stack Software Engineer (4+ Years) · Available Immediately
+                  Full-Stack Developer &amp; AI Engineer (4+ Years)
                 </motion.h3>
                 
                 <motion.p 
@@ -140,7 +140,7 @@ export const Home = () => {
                   className="text-secondary mb-4 max-w-xl fs-5 lh-base" 
                   style={{ maxWidth: "560px" }}
                 >
-                  Architecting high-concurrency multi-tenant backends, responsive web platforms, and cross-platform desktop & mobile applications.
+                  Architecting applied AI agents, Hybrid RAG automation systems, high-concurrency multi-tenant backends, and cross-platform web, desktop &amp; mobile applications.
                 </motion.p>
 
                 {/* Functional Interactive Trigger Node */}

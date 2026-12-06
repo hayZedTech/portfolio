@@ -3,19 +3,24 @@ import { motion } from "framer-motion";
 export const Services = () => {
   const serviceOfferings = [
     {
+      title: "Applied AI & Automation",
+      icon: "🤖",
+      desc: "Designing and deploying production AI agents, Hybrid Search RAG pipelines (pgvector + full-text), structured LLM workflows, multi-model failover systems, and end-to-end business automation across WhatsApp, email, and webhooks."
+    },
+    {
       title: "Front-end Engineering",
       icon: "🌐",
-      desc: "Building semantic, responsive, and performance-optimized user interfaces. Transforming complex design languages into fluid client-side applications with absolute attention to layout stability, intuitive user interactions, and cross-device responsiveness."
+      desc: "Building semantic, responsive, and performance-optimized user interfaces in React, Next.js, TypeScript, and Tailwind CSS with strong attention to layout stability, dark/light contrast, and intuitive workflows."
     },
     {
       title: "Back-end Architecture",
       icon: "⚙️",
-      desc: "Designing and scaling secure, high-performance server infrastructures. Architecting production-grade REST & GraphQL APIs, managing relational database environments, processing server-side data flows, and implementing robust stateful or stateless security protocols."
+      desc: "Designing and scaling secure, high-concurrency server infrastructures in Python (FastAPI, Django DRF), Node.js, and PostgreSQL. Experienced in multi-tenant isolation, payment webhooks, HMAC/JWT security, and OpenAPI docs."
     },
     {
       title: "Mobile App Development",
       icon: "📱",
-      desc: "Engineering high-performance, cross-platform mobile applications using React Native and Expo. Seamlessly integrating hardware features like high-speed barcode scanners, managing complex local data stores, and implementing real-time data sync."
+      desc: "Engineering high-performance, cross-platform mobile applications using React Native, Expo, and Capacitor. Integrating hardware features like Bluetooth LE receipt printers, barcode scanners, push notifications, and real-time sync."
     }
   ];
 
@@ -38,7 +43,7 @@ export const Services = () => {
         {/* Services Grid */}
         <div className="row g-4 justify-content-center">
           {serviceOfferings.map((service, idx) => (
-            <div key={idx} className="col-12 col-md-6 col-lg-4 d-flex" data-aos="fade-up">
+            <div key={idx} className="col-12 col-md-6 d-flex" data-aos="fade-up">
               <motion.div 
                 className="card border-0 bg-white p-4 p-xl-5 w-100 d-flex flex-column text-center text-lg-start"
                 style={{ 
