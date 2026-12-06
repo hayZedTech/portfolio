@@ -355,17 +355,13 @@ export const Projects = () => {
                         onMouseEnter={(e) => { e.currentTarget.style.transform = "scale(1.04)"; }}
                         onMouseLeave={(e) => { e.currentTarget.style.transform = "scale(1)"; }}
                       />
-                      <div className="position-absolute top-0 end-0 m-3">
-                        {project.isPrivate ? (
+                      {project.isPrivate && (
+                        <div className="position-absolute top-0 end-0 m-3">
                           <span className="badge bg-dark bg-opacity-85 backdrop-blur border border-info border-opacity-50 text-info px-3 py-1.5 rounded-pill small fw-semibold">
-                            🔒 Private · In Dev
+                            🔒 Private · Commercial
                           </span>
-                        ) : (
-                          <span className="badge bg-dark bg-opacity-75 backdrop-blur px-3 py-1.5 rounded-pill small fw-semibold">
-                            ID: #{project.id}
-                          </span>
-                        )}
-                      </div>
+                        </div>
+                      )}
                     </div>
 
                     {/* Card Description Data Segment */}
