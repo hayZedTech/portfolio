@@ -49,8 +49,9 @@ export const Projects = () => {
       ],
       img: pitchflow_ai,
       demoLink: "https://pitchflow-ai-auto.vercel.app",
-      docsLink: "https://pitchflow-ai-gkyp.onrender.com/docs",
-      docsLabel: "📄 Swagger API Docs",
+      // Hidden for now while API docs are restricted in production
+      // docsLink: "https://pitchflow-ai-gkyp.onrender.com/docs",
+      // docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/pitchflow-ai",
       languages: ["Python", "FastAPI", "Next.js 16", "TypeScript", "PostgreSQL", "Gemini API", "Gmail SMTP/IMAP", "HMAC Auth", "Tailwind CSS v4", "Pytest"]
     },
@@ -105,8 +106,9 @@ export const Projects = () => {
       ],
       img: supportflow_ai,
       demoLink: "https://supportflow-ai-app.vercel.app",
-      docsLink: "https://supportflow-ai-api-xrha.onrender.com/docs",
-      docsLabel: "📄 Swagger API Docs",
+      // Hidden for now while API docs are restricted in production
+      // docsLink: "https://supportflow-ai-api-xrha.onrender.com/docs",
+      // docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/supportflow-ai-api",
       languages: ["Python", "FastAPI", "Next.js", "PostgreSQL pgvector", "Gemini API", "Hybrid RAG", "SSE Streaming", "AI Agents", "n8n", "Pytest"]
     },
@@ -123,8 +125,9 @@ export const Projects = () => {
       ],
       img: whatsflow_ai,
       demoLink: "https://whatsflow-ai-auto.vercel.app",
-      docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
-      docsLabel: "📄 Swagger API Docs",
+      // Hidden for now while API docs are restricted in production
+      // docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
+      // docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/whatsflow-ai",
       languages: ["Python", "FastAPI", "Next.js", "TypeScript", "PostgreSQL pgvector", "Gemini API", "Paystack & Flutterwave", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
     },
