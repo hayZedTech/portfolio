@@ -150,8 +150,7 @@ export const Projects = () => {
       desc: "A shared cloud inventory and order backend designed for multiple B2B companies to operate safely on one system without ever seeing each other's data. Prevents overselling during heavy traffic spikes, exports bulk sales and stock reports in the background, and notifies connected apps automatically.",
       img: multitenant_saas,
       demoLink: null,
-      // Hidden for now
-      // docsLink: "https://multitenant-saas-byx3.onrender.com/api/v1/docs/",
+      docsLink: "https://multitenant-saas-byx3.onrender.com/api/v1/docs/",
       githubLink: "https://github.com/hayZedTech/multitenant-saas",
       languages: ["Python", "Django", "DRF", "PostgreSQL", "AWS S3 (boto3)", "Celery", "Redis", "JWT Auth", "drf-spectacular"]
     },
@@ -204,8 +203,7 @@ export const Projects = () => {
       desc: "A fast, secure publishing backend for content platforms and blogs. Manages user accounts, author-only editing permissions, article publishing, and comments, paired with interactive API documentation.",
       img: hayzed_blog_api,
       demoLink: null,
-      // Hidden for now
-      // docsLink: "https://django-blog-cyxr.onrender.com/api/docs/swagger/",
+      docsLink: "https://django-blog-cyxr.onrender.com/api/docs/swagger/",
       githubLink: "https://github.com/hayZedTech/django-blog", 
       languages: ["Python", "Django", "DRF", "PostgreSQL", "JWT Auth", "drf-spectacular", "Gunicorn", "WhiteNoise"]
     },
