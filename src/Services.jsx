@@ -5,7 +5,7 @@ export const Services = () => {
     {
       title: "Applied AI & Automation",
       icon: "🤖",
-      desc: "Designing and deploying production omnichannel AI agents across WhatsApp, embeddable web chatboxes, and LiveKit voice/SIP telephony—combining multimodal image search & voice-note transcription, Hybrid Search RAG (pgvector), self-teaching memory workflows, and end-to-end webhook automation."
+      desc: "Designing and deploying production omnichannel AI agents across WhatsApp and embeddable web chatboxes—combining multimodal image matching & voice-note transcription, Hybrid Search RAG (pgvector), self-teaching memory workflows, and end-to-end webhook automation."
     },
     {
       title: "Front-end Engineering",

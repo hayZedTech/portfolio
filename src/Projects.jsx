@@ -39,12 +39,12 @@ export const Projects = () => {
     {
       id: 18,
       categories: ["web", "backend"],
-      title: "WhatsFlow AI: Multi-Tenant Omnichannel Sales, Live Voice & Business Automation Platform",
-      desc: "A 4-tier multi-tenant AI platform unifying WhatsApp Cloud API automation, an embeddable website chatbox widget, and LiveKit real-time Voice/SIP calling. Businesses sync live POS/inventory catalogs via webhooks or upload PDF catalogs, automate customer support via text, playable voice notes, and visual product photo matching, capture payments via Paystack, Flutterwave, or bank transfer, escalate developer/sales leads, and teach AI rules directly from WhatsApp with revision rollback.",
+      title: "WhatsFlow AI: Multi-Tenant Omnichannel Sales, Chatbox & Business Automation Platform",
+      desc: "A 4-tier multi-tenant AI platform unifying WhatsApp Cloud API automation and an embeddable website chatbox widget (also featured directly on the login & demo screen alongside a WhatsApp/Email support desk). Businesses sync live POS/inventory catalogs via webhooks or upload PDF catalogs, automate customer support via text, playable voice notes, and visual product photo matching, capture payments via Paystack, Flutterwave, or bank transfer, escalate support/developer leads, and teach AI rules directly from WhatsApp with revision rollback.",
       highlights: [
-        "227 FastAPI Endpoints, 4-Tier Multi-Tenant SaaS & 100/100 Pytest Suite: Separates Super Admin console, Registered Business Partners (live REST/webhook catalog sync, OTP store linking vaults & SSO handoff), Store Owners, and Public Customers with strict tenant isolation and Hybrid Search RAG (pgvector + tsvector).",
-        "Multimodal Vision, Voice Notes & Embeddable Widget (widget.js): Matches uploaded product photos against store catalogs using SHA-256 pixel hashing + Gemini Vision comparison, transcribes and plays WebM audio notes with collapsible text toggles, streams live SSE updates, and escalates inquiries straight to WhatsApp.",
-        "LiveKit Real-Time Voice AI & SIP Telephony: Powers conversational inbound and outbound phone/WebRTC calls with multilingual Nigerian English, Pidgin, Yoruba, Igbo, and Hausa STT/TTS, voice cloning, automated reminder calls, and Google Calendar appointment booking.",
+        "228 FastAPI Endpoints, 4-Tier Multi-Tenant SaaS & 101/101 Pytest Suite: Separates Super Admin console, Registered Business Partners (live REST/webhook catalog sync, OTP store linking vaults & SSO handoff), Store Owners, and Public Customers with strict tenant isolation and Hybrid Search RAG (pgvector + tsvector).",
+        "Embeddable Web Chatbox (widget.js) & Login Demo/Support Assistant: Lets any business embed a branded floating AI assistant (and powers the interactive WhatsFlow AI chatbox & WhatsApp/Email support modal right on the login/sign-up screen) with scoped platform-only documentation and developer lead escalation.",
+        "Multimodal Vision & Playable Voice Notes: Matches uploaded product photos (JPG/PNG/WebP/JFIF/HEIC) against store catalogs using SHA-256 pixel hashing + Gemini Vision comparison, records and plays WebM audio notes with speech transcription and collapsible text view, and streams real-time SSE updates.",
         "Self-Teaching Admin Memory, Media Lifecycle & Multi-Format Exports: Saves WhatsApp & console AI corrections with Previous vs Latest diff rollback, tracks missed demand & bulk escalations, auto-purges replaced/deleted assets from Cloudinary, verifies Paystack HMAC-SHA512 & Flutterwave webhooks, and exports logs to PDF, Excel (.xlsx), and CSV."
       ],
       img: whatsflow_ai,
@@ -53,7 +53,7 @@ export const Projects = () => {
       // docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
       // docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/whatsflow-ai",
-      languages: ["Python", "FastAPI", "Next.js 16", "React 19", "TypeScript", "PostgreSQL pgvector", "LiveKit Voice AI", "Gemini Multimodal", "SSE Streaming", "Cloudinary", "Paystack & Flutterwave", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
+      languages: ["Python", "FastAPI", "Next.js 16", "React 19", "TypeScript", "PostgreSQL pgvector", "Gemini Multimodal", "Embeddable JS Widget", "Voice Notes & Audio STT", "SSE Streaming", "Cloudinary", "Paystack & Flutterwave", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
     },
     {
       id: 16,

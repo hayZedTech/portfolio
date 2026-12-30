@@ -140,7 +140,7 @@ export const Home = () => {
                   className="text-secondary mb-4 max-w-xl fs-5 lh-base" 
                   style={{ maxWidth: "560px" }}
                 >
-                  Architecting multimodal AI &amp; Live Voice agents, Hybrid RAG automation systems, high-concurrency multi-tenant backends, and cross-platform web, desktop &amp; mobile applications.
+                  Architecting multimodal AI &amp; voice-note agents, Hybrid RAG automation systems, high-concurrency multi-tenant backends, and cross-platform web, desktop &amp; mobile applications.
                 </motion.p>
 
                 {/* Functional Interactive Trigger Node */}

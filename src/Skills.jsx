@@ -47,7 +47,7 @@ export const Skills = () => {
         { name: "Stateless JWT, SSO & Refresh Tokens", icon: "/icons/git.png" },
         { name: "Fine-Grained RBAC & Audit Logs", icon: "/icons/git.png" },
         { name: "Gemini Multimodal (Vision & Audio) & RAG", icon: "/icons/deploy.png" },
-        { name: "LiveKit Real-Time Voice AI (STT / TTS / SIP)", icon: "/icons/socketio.png" },
+        { name: "Voice Notes & Audio Transcription", icon: "/icons/socketio.png" },
         { name: "SSE Real-Time Streams & WebSockets", icon: "/icons/socketio.png" },
         { name: "n8n Workflow Automation & Webhooks", icon: "/icons/socketio.png" },
         { name: "OpenAPI 3.0 (Swagger / Redoc)", icon: "/icons/deploy.png" },

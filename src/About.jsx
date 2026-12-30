@@ -3,9 +3,9 @@ import { motion } from "framer-motion";
 export const About = () => {
   const engineeringPillars = [
     {
-      title: "Applied AI, Live Voice & Multimodal Engineering 🤖",
-      desc: "Building production omnichannel AI agents across WhatsApp, embeddable web chatboxes, and LiveKit voice/SIP telephony—combining multimodal vision & voice-note pipelines, pgvector Hybrid Search RAG, structured Pydantic extraction, self-teaching admin memory with rollback, and n8n automation.",
-      tech: ["Google Gemini Multimodal", "LiveKit Voice & SIP", "Hybrid RAG (pgvector)", "FastAPI", "Prompt Guardrails", "n8n Automation"]
+      title: "Applied AI & Multimodal Automation 🤖",
+      desc: "Building production omnichannel AI agents across WhatsApp and embeddable web chatboxes—combining multimodal image matching & voice-note transcription, pgvector Hybrid Search RAG, structured Pydantic extraction, self-teaching admin memory with rollback, and n8n automation.",
+      tech: ["Google Gemini Multimodal", "WhatsApp & Web Chatbox", "Hybrid RAG (pgvector)", "FastAPI", "Prompt Guardrails", "n8n Automation"]
     },
     {
       title: "Frontend & Desktop Systems 🌐",
@@ -55,15 +55,15 @@ export const About = () => {
             <div className="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
               <span className="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold mb-2">FULL-STACK DEVELOPER &amp; AI ENGINEER</span>
               <h3 className="text-dark fw-bold display-6">Azeez Ololade <span className="text-info fs-4 fw-medium">(hayZed)</span></h3>
-              <p className="text-muted mb-1 fw-semibold">Applied AI Systems · Live Voice, Multimodal Agents &amp; Hybrid RAG</p>
+              <p className="text-muted mb-1 fw-semibold">Applied AI Systems · Multimodal Agents, Hybrid RAG &amp; Workflow Automation</p>
               <p className="text-secondary small mb-0">Full-Stack Delivery · Multi-Tenant APIs, Web, Desktop &amp; Mobile Platforms</p>
             </div>
             <div className="col-lg-8 border-start-lg">
               <p className="text-secondary fs-5 lh-base mb-0 ps-lg-4">
                 I work at the intersection of full-stack engineering and applied AI, designing and shipping production
-                software end-to-end. On the AI side, I build omnichannel conversational agents, LiveKit voice &amp; SIP
-                pipelines, multimodal vision/audio workflows, pgvector Hybrid RAG systems, and human-in-the-loop automation
-                tools (WhatsFlow AI, PitchFlow AI, SupportFlow AI). On the full-stack side, I architect multi-tenant
+                software end-to-end. On the AI side, I build omnichannel conversational agents, multimodal vision &amp;
+                voice-note workflows, pgvector Hybrid RAG systems, and human-in-the-loop automation tools (WhatsFlow AI,
+                PitchFlow AI, SupportFlow AI). On the full-stack side, I architect multi-tenant ERP/POS backends,
                 ERP/POS backends, marketplaces, and cross-platform web, desktop, and mobile systems in Python
                 (FastAPI/Django), Node.js, React/Next.js, TypeScript, and PostgreSQL.
               </p>
