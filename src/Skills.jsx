@@ -16,6 +16,7 @@ export const Skills = () => {
         { name: "Tailwind CSS", icon: "/icons/css1.png" },
         { name: "Material UI & Bootstrap", icon: "/icons/bootstrap1.png" },
         { name: "Zustand & Context API", icon: "/icons/js1.png" },
+        { name: "Embeddable JS Widgets", icon: "/icons/js1.png" },
         { name: "Recharts & Framer Motion", icon: "/icons/ui_ux1.jfif" }
       ]
     },
@@ -31,7 +32,7 @@ export const Skills = () => {
         { name: "MongoDB & Redis", icon: "/icons/mongodb.png" },
         { name: "Celery Async Workers", icon: "/icons/node.png" },
         { name: "Supabase, Appwrite & Firebase FCM", icon: "/icons/deploy.png" },
-        { name: "AWS S3 (boto3 & Presigned URLs)", icon: "/icons/deploy.png" },
+        { name: "AWS S3 & Cloudinary Media Pipeline", icon: "/icons/deploy.png" },
         { name: "Docker & GitHub Actions (CI/CD)", icon: "/icons/git.png" },
         { name: "Render & Vercel Deployment", icon: "/icons/deploy.png" }
       ]
@@ -45,12 +46,13 @@ export const Skills = () => {
         { name: "Pessimistic Locking (SELECT FOR UPDATE)", icon: "/icons/sql.png" },
         { name: "Stateless JWT, SSO & Refresh Tokens", icon: "/icons/git.png" },
         { name: "Fine-Grained RBAC & Audit Logs", icon: "/icons/git.png" },
-        { name: "AI / LLM APIs, RAG & Tool Agents", icon: "/icons/deploy.png" },
+        { name: "Gemini Multimodal (Vision & Audio) & RAG", icon: "/icons/deploy.png" },
+        { name: "LiveKit Real-Time Voice AI (STT / TTS / SIP)", icon: "/icons/socketio.png" },
+        { name: "SSE Real-Time Streams & WebSockets", icon: "/icons/socketio.png" },
         { name: "n8n Workflow Automation & Webhooks", icon: "/icons/socketio.png" },
         { name: "OpenAPI 3.0 (Swagger / Redoc)", icon: "/icons/deploy.png" },
-        { name: "Socket.IO & WebSockets", icon: "/icons/socketio.png" },
         { name: "Zod, Pytest, Winston & Helmet", icon: "/icons/js1.png" },
-        { name: "Stripe API, Brevo & PDFKit", icon: "/icons/stripe.png" },
+        { name: "Paystack, Flutterwave & Stripe Webhooks", icon: "/icons/stripe.png" },
         { name: "Git, GitHub & Technical Mentorship", icon: "/icons/git.png" }
       ]
     }

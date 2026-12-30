@@ -5,7 +5,7 @@ export const Services = () => {
     {
       title: "Applied AI & Automation",
       icon: "🤖",
-      desc: "Designing and deploying production AI agents, Hybrid Search RAG pipelines (pgvector + full-text), structured LLM workflows, multi-model failover systems, and end-to-end business automation across WhatsApp, email, and webhooks."
+      desc: "Designing and deploying production omnichannel AI agents across WhatsApp, embeddable web chatboxes, and LiveKit voice/SIP telephony—combining multimodal image search & voice-note transcription, Hybrid Search RAG (pgvector), self-teaching memory workflows, and end-to-end webhook automation."
     },
     {
       title: "Front-end Engineering",
@@ -15,7 +15,7 @@ export const Services = () => {
     {
       title: "Back-end Architecture",
       icon: "⚙️",
-      desc: "Designing and scaling secure, high-concurrency server infrastructures in Python (FastAPI, Django DRF), Node.js, and PostgreSQL. Experienced in multi-tenant isolation, payment webhooks, HMAC/JWT security, and OpenAPI docs."
+      desc: "Designing and scaling secure, high-concurrency server infrastructures in Python (FastAPI, Django DRF), Node.js, and PostgreSQL. Experienced in 4-tier multi-tenant SaaS isolation, real-time SSE streams, payment webhooks, Cloudinary media lifecycles, HMAC/JWT security, and OpenAPI docs."
     },
     {
       title: "Mobile App Development",

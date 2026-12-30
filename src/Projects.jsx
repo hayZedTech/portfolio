@@ -37,23 +37,23 @@ export const Projects = () => {
 
   const projects = [
     {
-      id: 19,
+      id: 18,
       categories: ["web", "backend"],
-      title: "PitchFlow AI: Application, Proposal & Outreach Automation Studio",
-      desc: "An AI-powered workspace for job applications, freelance proposals, and client outreach. Upload your CVs or pitch decks and connect your portfolio or GitHub once. Whenever you paste a job listing, client brief, or webpage link, PitchFlow AI scores how well you match, warns you if you already contacted that company, picks the best PDF to attach, drafts a tailored email (plus answers for online forms), and saves it straight to your Gmail Drafts or sends it in one click.",
+      title: "WhatsFlow AI: Multi-Tenant Omnichannel Sales, Live Voice & Business Automation Platform",
+      desc: "A 4-tier multi-tenant AI platform unifying WhatsApp Cloud API automation, an embeddable website chatbox widget, and LiveKit real-time Voice/SIP calling. Businesses sync live POS/inventory catalogs via webhooks or upload PDF catalogs, automate customer support via text, playable voice notes, and visual product photo matching, capture payments via Paystack, Flutterwave, or bank transfer, escalate developer/sales leads, and teach AI rules directly from WhatsApp with revision rollback.",
       highlights: [
-        "AI Profile Intelligence & Live Sync: Pulls public GitHub repos via API, extracts static and JS SPA portfolios cleanly, indexes uploaded PDF CVs/decks in PostgreSQL (including raw PDF bytes), and auto-fills skills, first-person bio, and standout angles.",
-        "Smart Main-Content URL Scraper & Fit Engine: Strips job-board mega-menus and filter dropdowns, preserves hidden mailto/apply links, scores alignment (0-100%), flags skill gaps, recommends the best-fit PDF attachment, and generates copy-ready web portal Q&A answers.",
-        "Real Gmail Drafts (IMAP) + Direct Send (SMTP) & 1-Click Follow-Ups: Appends RFC-5322 MIME emails with attached PDFs directly into [Gmail]/Drafts or sends on final human confirmation, paired with duplicate checks and a 1-click Follow-Up drafter.",
-        "Dual-Mode Server-Side Security & 17/17 Pytest Suite: Separates an isolated Public Demo Sandbox (zero access to private DB, CVs, or Gmail) from Owner Mode unlocked via constant-time passcode verification and HMAC-SHA256 Bearer tokens."
+        "227 FastAPI Endpoints, 4-Tier Multi-Tenant SaaS & 100/100 Pytest Suite: Separates Super Admin console, Registered Business Partners (live REST/webhook catalog sync, OTP store linking vaults & SSO handoff), Store Owners, and Public Customers with strict tenant isolation and Hybrid Search RAG (pgvector + tsvector).",
+        "Multimodal Vision, Voice Notes & Embeddable Widget (widget.js): Matches uploaded product photos against store catalogs using SHA-256 pixel hashing + Gemini Vision comparison, transcribes and plays WebM audio notes with collapsible text toggles, streams live SSE updates, and escalates inquiries straight to WhatsApp.",
+        "LiveKit Real-Time Voice AI & SIP Telephony: Powers conversational inbound and outbound phone/WebRTC calls with multilingual Nigerian English, Pidgin, Yoruba, Igbo, and Hausa STT/TTS, voice cloning, automated reminder calls, and Google Calendar appointment booking.",
+        "Self-Teaching Admin Memory, Media Lifecycle & Multi-Format Exports: Saves WhatsApp & console AI corrections with Previous vs Latest diff rollback, tracks missed demand & bulk escalations, auto-purges replaced/deleted assets from Cloudinary, verifies Paystack HMAC-SHA512 & Flutterwave webhooks, and exports logs to PDF, Excel (.xlsx), and CSV."
       ],
-      img: pitchflow_ai,
-      demoLink: "https://pitchflow-ai-auto.vercel.app",
+      img: whatsflow_ai,
+      demoLink: "https://whatsflow-ai-auto.vercel.app",
       // Hidden for now while API docs are restricted in production
-      // docsLink: "https://pitchflow-ai-gkyp.onrender.com/docs",
+      // docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
       // docsLabel: "📄 Swagger API Docs",
-      githubLink: "https://github.com/hayZedTech/pitchflow-ai",
-      languages: ["Python", "FastAPI", "Next.js 16", "TypeScript", "PostgreSQL", "Gemini API", "Gmail SMTP/IMAP", "HMAC Auth", "Tailwind CSS v4", "Pytest"]
+      githubLink: "https://github.com/hayZedTech/whatsflow-ai",
+      languages: ["Python", "FastAPI", "Next.js 16", "React 19", "TypeScript", "PostgreSQL pgvector", "LiveKit Voice AI", "Gemini Multimodal", "SSE Streaming", "Cloudinary", "Paystack & Flutterwave", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
     },
     {
       id: 16,
@@ -94,6 +94,25 @@ export const Projects = () => {
       languages: ["PHP", "MySQL", "REST Mobile API", "Mobile-Web SSO", "Refresh Tokens", "Unified RBAC", "Brevo API", "PDF Invoicing", "PHP GD", "JavaScript", "Bootstrap"]
     },
     {
+      id: 19,
+      categories: ["web", "backend"],
+      title: "PitchFlow AI: Application, Proposal & Outreach Automation Studio",
+      desc: "An AI-powered workspace for job applications, freelance proposals, and client outreach. Upload your CVs or pitch decks and connect your portfolio or GitHub once. Whenever you paste a job listing, client brief, or webpage link, PitchFlow AI scores how well you match, warns you if you already contacted that company, picks the best PDF to attach, drafts a tailored email (plus answers for online forms), and saves it straight to your Gmail Drafts or sends it in one click.",
+      highlights: [
+        "AI Profile Intelligence & Live Sync: Pulls public GitHub repos via API, extracts static and JS SPA portfolios cleanly, indexes uploaded PDF CVs/decks in PostgreSQL (including raw PDF bytes), and auto-fills skills, first-person bio, and standout angles.",
+        "Smart Main-Content URL Scraper & Fit Engine: Strips job-board mega-menus and filter dropdowns, preserves hidden mailto/apply links, scores alignment (0-100%), flags skill gaps, recommends the best-fit PDF attachment, and generates copy-ready web portal Q&A answers.",
+        "Real Gmail Drafts (IMAP) + Direct Send (SMTP) & 1-Click Follow-Ups: Appends RFC-5322 MIME emails with attached PDFs directly into [Gmail]/Drafts or sends on final human confirmation, paired with duplicate checks and a 1-click Follow-Up drafter.",
+        "Dual-Mode Server-Side Security & 17/17 Pytest Suite: Separates an isolated Public Demo Sandbox (zero access to private DB, CVs, or Gmail) from Owner Mode unlocked via constant-time passcode verification and HMAC-SHA256 Bearer tokens."
+      ],
+      img: pitchflow_ai,
+      demoLink: "https://pitchflow-ai-auto.vercel.app",
+      // Hidden for now while API docs are restricted in production
+      // docsLink: "https://pitchflow-ai-gkyp.onrender.com/docs",
+      // docsLabel: "📄 Swagger API Docs",
+      githubLink: "https://github.com/hayZedTech/pitchflow-ai",
+      languages: ["Python", "FastAPI", "Next.js 16", "TypeScript", "PostgreSQL", "Gemini API", "Gmail SMTP/IMAP", "HMAC Auth", "Tailwind CSS v4", "Pytest"]
+    },
+    {
       id: 17,
       categories: ["backend", "web"],
       title: "SupportFlow AI: AI Customer Support, PDF Knowledge Base & Ticket Triage",
@@ -111,25 +130,6 @@ export const Projects = () => {
       // docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/supportflow-ai-api",
       languages: ["Python", "FastAPI", "Next.js", "PostgreSQL pgvector", "Gemini API", "Hybrid RAG", "SSE Streaming", "AI Agents", "n8n", "Pytest"]
-    },
-    {
-      id: 18,
-      categories: ["web", "backend"],
-      title: "WhatsFlow AI: Multi-Tenant WhatsApp Sales & Order Platform",
-      desc: "A WhatsApp AI sales assistant built for small and large businesses. Businesses upload their price list (text or PDF), and the AI answers customer questions 24/7, remembers past conversations, logs confirmed orders automatically, and supports flexible checkout (direct bank transfer, Paystack, Flutterwave, or pay on delivery) with automatic payment receipts and live human takeover.",
-      highlights: [
-        "Multi-Tenant Hybrid RAG Catalog (pgvector + tsvector): Each onboarded business uploads PDF or plain-text price lists strictly isolated by business_id with idempotent re-uploads and PostgreSQL Hybrid Search.",
-        "Smart Sales Agent with Memory & Duplicate Guard: Remembers per-phone chat history and existing customer orders, automatically captures confirmed orders into PostgreSQL, and blocks duplicate orders within a 10-minute window.",
-        "Flexible Multi-Payment Strategy & Auto-Paid Webhooks: Supports Direct Bank Transfer, Paystack (HMAC-SHA512 /webhook/paystack), Flutterwave (verif-hash /webhook/flutterwave), Paystack + Transfer fallback, and Pay on Delivery with automatic WhatsApp payment receipts.",
-        "Mobile-First SaaS Dashboard & 10/10 Pytest Suite: Features live KPIs, customer inbox search, human takeover replies, searchable industry onboarding, 3-tier mobile cards with pagination, Light/Dark mode, CSV export, and 10 automated Pytest tests."
-      ],
-      img: whatsflow_ai,
-      demoLink: "https://whatsflow-ai-auto.vercel.app",
-      // Hidden for now while API docs are restricted in production
-      // docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
-      // docsLabel: "📄 Swagger API Docs",
-      githubLink: "https://github.com/hayZedTech/whatsflow-ai",
-      languages: ["Python", "FastAPI", "Next.js", "TypeScript", "PostgreSQL pgvector", "Gemini API", "Paystack & Flutterwave", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
     },
     {
       id: 9,
