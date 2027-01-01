@@ -99,7 +99,6 @@ export const Projects = () => {
     },
     {
       id: 19,
-      isFlagship: true,
       categories: ["web", "backend"],
       title: "PitchFlow AI: Application, Proposal & Outreach Automation Studio",
       desc: "An AI-powered workspace for job applications, freelance proposals, and client outreach. Upload your CVs or pitch decks and connect your portfolio or GitHub once. Whenever you paste a job listing, client brief, or webpage link, PitchFlow AI scores how well you match, warns you if you already contacted that company, picks the best PDF to attach, drafts a tailored email (plus answers for online forms), and saves it straight to your Gmail Drafts or sends it in one click.",
@@ -229,6 +228,7 @@ export const Projects = () => {
     },
     {
       id: 2,
+      isFlagship: true,
       categories: ["web"],
       title: "Expense Management Dashboard",
       desc: "A personal and small-team budget tracker that makes it easy to log daily spending, organize expenses by category, monitor remaining budgets, and spot spending patterns through clear interactive charts.",
@@ -287,7 +287,7 @@ export const Projects = () => {
   const categoryProjects = projects.filter((p) => p.categories.includes(activeTab));
   const flagshipProjects = categoryProjects.filter((p) => p.isFlagship);
   const earlierProjects = categoryProjects.filter((p) => !p.isFlagship);
-  const filteredProjects = showEarlier ? categoryProjects : flagshipProjects;
+  const filteredProjects = showEarlier ? [...flagshipProjects, ...earlierProjects] : flagshipProjects;
 
   return (
     <>
