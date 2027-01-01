@@ -4,7 +4,7 @@ export const About = () => {
   const engineeringPillars = [
     {
       title: "Applied AI & Multimodal Automation 🤖",
-      desc: "Building production omnichannel AI agents across WhatsApp and embeddable web chatboxes—combining multimodal image matching & voice-note transcription, pgvector Hybrid Search RAG, structured Pydantic extraction, self-teaching admin memory with rollback, and n8n automation.",
+      desc: "Building production omnichannel AI agents across WhatsApp and embeddable web chatboxes, combining multimodal image matching & voice-note transcription, pgvector Hybrid Search RAG, structured Pydantic extraction, self-teaching admin memory with rollback, and n8n automation.",
       tech: ["Google Gemini Multimodal", "WhatsApp & Web Chatbox", "Hybrid RAG (pgvector)", "FastAPI", "Prompt Guardrails", "n8n Automation"]
     },
     {

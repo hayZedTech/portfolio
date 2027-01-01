@@ -28,6 +28,7 @@ export const Projects = () => {
   const [showModal, setShowModal] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
   const [activeTab, setActiveTab] = useState("web");
+  const [showEarlier, setShowEarlier] = useState(false);
 
   const categories = [
     { id: "web", label: "Frontend & Fullstack Web 🌐" },
@@ -38,6 +39,7 @@ export const Projects = () => {
   const projects = [
     {
       id: 18,
+      isFlagship: true,
       categories: ["web", "backend"],
       title: "WhatsFlow AI: Multi-Tenant Omnichannel Sales, Chatbox & Business Automation Platform",
       desc: "A 4-tier multi-tenant AI platform unifying WhatsApp Cloud API automation and an embeddable website chatbox widget (also featured directly on the login & demo screen alongside a WhatsApp/Email support desk). Businesses sync live POS/inventory catalogs via webhooks or upload PDF catalogs, automate customer support via text, playable voice notes, and visual product photo matching, capture payments via Paystack, Flutterwave, or bank transfer, escalate support/developer leads, and teach AI rules directly from WhatsApp with revision rollback.",
@@ -57,6 +59,7 @@ export const Projects = () => {
     },
     {
       id: 16,
+      isFlagship: true,
       categories: ["web", "backend", "mobile"],
       isPrivate: true,
       roleBadge: "Core Dev Team · Private",
@@ -76,6 +79,7 @@ export const Projects = () => {
     },
     {
       id: 4,
+      isFlagship: true,
       categories: ["web", "backend"],
       isPrivate: true,
       roleBadge: "Core Dev Team · Private",
@@ -95,6 +99,7 @@ export const Projects = () => {
     },
     {
       id: 19,
+      isFlagship: true,
       categories: ["web", "backend"],
       title: "PitchFlow AI: Application, Proposal & Outreach Automation Studio",
       desc: "An AI-powered workspace for job applications, freelance proposals, and client outreach. Upload your CVs or pitch decks and connect your portfolio or GitHub once. Whenever you paste a job listing, client brief, or webpage link, PitchFlow AI scores how well you match, warns you if you already contacted that company, picks the best PDF to attach, drafts a tailored email (plus answers for online forms), and saves it straight to your Gmail Drafts or sends it in one click.",
@@ -114,6 +119,7 @@ export const Projects = () => {
     },
     {
       id: 17,
+      isFlagship: true,
       categories: ["backend", "web"],
       title: "SupportFlow AI: AI Customer Support, PDF Knowledge Base & Ticket Triage",
       desc: "An AI customer support platform that helps teams answer questions and resolve tickets faster. Upload company handbooks or policy PDFs, and the AI responds using only verified company documents, sorts and escalates urgent tickets automatically, drafts ready-to-send customer email replies, and tracks everything from a clean dashboard.",
@@ -133,6 +139,7 @@ export const Projects = () => {
     },
     {
       id: 9,
+      isFlagship: true,
       categories: ["web"],
       title: "Stephotec Student & Institution Portal",
       desc: "A school and training institution portal with dedicated Admin and Student dashboards. Schools can manage student records, weekly timetables, course progress, and online quizzes, while automatically generating downloadable student ID cards and completion certificates.",
@@ -145,6 +152,7 @@ export const Projects = () => {
     },
     {
       id: 13,
+      isFlagship: true,
       categories: ["backend"],
       title: "Multi-Tenant SaaS B2B Inventory API",
       desc: "A shared cloud inventory and order backend designed for multiple B2B companies to operate safely on one system without ever seeing each other's data. Prevents overselling during heavy traffic spikes, exports bulk sales and stock reports in the background, and notifies connected apps automatically.",
@@ -156,6 +164,7 @@ export const Projects = () => {
     },
     {
       id: 15,
+      isFlagship: true,
       categories: ["backend"],
       title: "Stephotec Student Management API",
       desc: "The backend engine powering student admissions, multi-course enrollments, automatic matriculation ID generation, and academic history tracking for training institutions, complete with interactive API documentation for partner integrations.",
@@ -168,6 +177,7 @@ export const Projects = () => {
     },
     {
       id: 14,
+      isFlagship: true,
       categories: ["mobile"],
       title: "TradeTalk Real-Time Chat & Business App",
       desc: "A mobile messaging app built for fast business and personal communication. Supports instant direct messages, voice notes, online status and typing indicators, message search, push notifications, light/dark themes, and user moderation.",
@@ -274,7 +284,10 @@ export const Projects = () => {
     setShowModal(true);
   };
 
-  const filteredProjects = projects.filter((p) => p.categories.includes(activeTab));
+  const categoryProjects = projects.filter((p) => p.categories.includes(activeTab));
+  const flagshipProjects = categoryProjects.filter((p) => p.isFlagship);
+  const earlierProjects = categoryProjects.filter((p) => !p.isFlagship);
+  const filteredProjects = showEarlier ? categoryProjects : flagshipProjects;
 
   return (
     <>
@@ -313,7 +326,10 @@ export const Projects = () => {
                   borderColor: activeTab === tab.id ? "transparent" : "#e2e8f0",
                   fontSize: "0.92rem"
                 }}
-                onClick={() => setActiveTab(tab.id)}
+                onClick={() => {
+                  setActiveTab(tab.id);
+                  setShowEarlier(false);
+                }}
               >
                 {tab.label}
               </button>
@@ -554,6 +570,21 @@ export const Projects = () => {
               ))}
             </AnimatePresence>
           </motion.div>
+
+          {earlierProjects.length > 0 && (
+            <div className="text-center mt-5">
+              <button
+                type="button"
+                className="btn btn-outline-secondary bg-white text-dark fw-semibold px-4 py-2 rounded-pill shadow-sm"
+                style={{ borderColor: "#cbd5e1", fontSize: "0.92rem" }}
+                onClick={() => setShowEarlier((prev) => !prev)}
+              >
+                {showEarlier
+                  ? "Hide Earlier Projects"
+                  : `Show Earlier Projects (${earlierProjects.length})`}
+              </button>
+            </div>
+          )}
         </div>
       </section>
 
