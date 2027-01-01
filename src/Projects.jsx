@@ -18,7 +18,7 @@ import multitenant_saas from "./Images/multitenant-saas.png";
 import tradetalk from "./Images/tradetalk.png";
 import stephotec_api_docs from "./Images/stephotec_api_docs.jpg";
 import stephotec_portal from "./Images/stephotec_portal.png";
-import qidvent_showcase from "./Images/qidvent_showcase.png";
+import qidvent_showcase from "./Images/qidvent_showcase.jpg";
 import qidaf_showcase from "./Images/qidaf_showcase.png";
 import supportflow_ai from "./Images/supportflow_ai.png";
 import whatsflow_ai from "./Images/whatsflow_ai.jpg";
