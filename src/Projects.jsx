@@ -40,22 +40,26 @@ export const Projects = () => {
     {
       id: 18,
       isFlagship: true,
-      categories: ["web", "backend"],
+      categories: ["web", "backend", "mobile"],
       title: "WhatsFlow AI: Multi-Tenant Omnichannel Sales, Chatbox & Business Automation Platform",
-      desc: "A 4-tier multi-tenant AI platform unifying WhatsApp Cloud API automation and an embeddable website chatbox widget (also featured directly on the login & demo screen alongside a WhatsApp/Email support desk). Businesses sync live POS/inventory catalogs via webhooks or upload PDF catalogs, automate customer support via text, playable voice notes, and visual product photo matching, capture payments via Paystack, Flutterwave, or bank transfer, escalate support/developer leads, and teach AI rules directly from WhatsApp with revision rollback.",
+      mobileTitle: "WhatsFlow AI Mobile App: Android APK, iOS & Desktop Suite",
+      desc: "A 4-tier multi-tenant AI platform unifying WhatsApp Cloud API automation and an embeddable website chatbox widget (plus installable Capacitor Android APK, iPhone/Android Touch & Go Instant PWA, and Electron Desktop app). Businesses sync live POS/inventory catalogs via webhooks or upload PDF catalogs, automate customer support via text, playable voice notes, and visual product photo matching, capture payments via Paystack, Flutterwave, or bank transfer, escalate support/developer leads, and teach AI rules directly from WhatsApp with revision rollback.",
+      mobileDesc: "Cross-platform mobile and desktop app suite for WhatsFlow AI featuring a standalone Capacitor Android APK (WhatsFlow.apk), instant browser-to-home-screen installation for Android & iPhone Safari without App Store delays, Electron Windows desktop installer, live voice notes, multimodal photo product matching, and full multi-tenant workspace management on the go.",
       highlights: [
-        "228 FastAPI Endpoints, 4-Tier Multi-Tenant SaaS & 101/101 Pytest Suite: Separates Super Admin console, Registered Business Partners (live REST/webhook catalog sync, OTP store linking vaults & SSO handoff), Store Owners, and Public Customers with strict tenant isolation and Hybrid Search RAG (pgvector + tsvector).",
-        "Embeddable Web Chatbox (widget.js) & Login Demo/Support Assistant: Lets any business embed a branded floating AI assistant (and powers the interactive WhatsFlow AI chatbox & WhatsApp/Email support modal right on the login/sign-up screen) with scoped platform-only documentation and developer lead escalation.",
-        "Multimodal Vision & Playable Voice Notes: Matches uploaded product photos (JPG/PNG/WebP/JFIF/HEIC) against store catalogs using SHA-256 pixel hashing + Gemini Vision comparison, records and plays WebM audio notes with speech transcription and collapsible text view, and streams real-time SSE updates.",
-        "Self-Teaching Admin Memory, Media Lifecycle & Multi-Format Exports: Saves WhatsApp & console AI corrections with Previous vs Latest diff rollback, tracks missed demand & bulk escalations, auto-purges replaced/deleted assets from Cloudinary, verifies Paystack HMAC-SHA512 & Flutterwave webhooks, and exports logs to PDF, Excel (.xlsx), and CSV."
+        "Cross-Platform Mobile, PWA & Desktop Delivery (Capacitor Android APK + Instant Apps): Ships a live-hosted Capacitor Android .apk (~3.6 MB), zero-store Touch & Go Instant PWA installation across Android Chrome & iOS Safari, an Electron Windows setup installer, and a QR-ready Apps & Downloads Hub (/downloads).",
+        "FastAPI + Next.js 16 Architecture, 4-Tier Multi-Tenant SaaS & 123+ Pytest / Live Eval Suite: Separates Super Admin console, Registered Business Partners (live REST/webhook catalog sync, paginated catalog browsing, OTP store linking vaults & HMAC SSO handoff), Store Owners, and Public Customers with Hybrid Search RAG (pgvector + tsvector).",
+        "Unified Embeddable Web Chatbox (/embed/widget.js) & Progressive SSE Streaming: One shared chat engine with Dark Mode, 4 Web Audio reply sound chimes, status/delta SSE streaming, clickable route navigation links, and scoped platform/partner documentation.",
+        "Multimodal Vision, Playable Voice Notes & AI Telemetry Observability: Matches uploaded product photos (JPG/PNG/WebP/JFIF/HEIC) against store catalogs via pixel comparison, handles combined image + voice-note queries cleanly, tracks token usage & P95 latency traces, verifies Paystack/Flutterwave webhooks, and exports logs to PDF, Excel (.xlsx), and CSV."
       ],
       img: whatsflow_ai,
       demoLink: "https://whatsflow-ai-auto.vercel.app",
+      appsLink: "https://whatsflow-ai-auto.vercel.app/downloads",
+      appsLabel: "📱 Get App / APK",
       // Hidden for now while API docs are restricted in production
       // docsLink: "https://whatsflow-ai-8zvb.onrender.com/docs",
       // docsLabel: "📄 Swagger API Docs",
       githubLink: "https://github.com/hayZedTech/whatsflow-ai",
-      languages: ["Python", "FastAPI", "Next.js 16", "React 19", "TypeScript", "PostgreSQL pgvector", "Gemini Multimodal", "Embeddable JS Widget", "Voice Notes & Audio STT", "SSE Streaming", "Cloudinary", "Paystack & Flutterwave", "WhatsApp Cloud API", "Tailwind CSS", "Pytest"]
+      languages: ["Python", "FastAPI", "Next.js 16", "React 19", "TypeScript", "Capacitor Android APK", "PWA / iOS App", "Electron", "PostgreSQL pgvector", "Gemini Multimodal", "SSE Streaming", "WhatsApp Cloud API", "Paystack & Flutterwave", "Pytest"]
     },
     {
       id: 16,
@@ -99,6 +103,7 @@ export const Projects = () => {
     },
     {
       id: 19,
+      isFlagship: true,
       categories: ["web", "backend"],
       title: "PitchFlow AI: Application, Proposal & Outreach Automation Studio",
       desc: "An AI-powered workspace for job applications, freelance proposals, and client outreach. Upload your CVs or pitch decks and connect your portfolio or GitHub once. Whenever you paste a job listing, client brief, or webpage link, PitchFlow AI scores how well you match, warns you if you already contacted that company, picks the best PDF to attach, drafts a tailored email (plus answers for online forms), and saves it straight to your Gmail Drafts or sends it in one click.",
@@ -118,7 +123,6 @@ export const Projects = () => {
     },
     {
       id: 17,
-      isFlagship: true,
       categories: ["backend", "web"],
       title: "SupportFlow AI: AI Customer Support, PDF Knowledge Base & Ticket Triage",
       desc: "An AI customer support platform that helps teams answer questions and resolve tickets faster. Upload company handbooks or policy PDFs, and the AI responds using only verified company documents, sorts and escalates urgent tickets automatically, drafts ready-to-send customer email replies, and tracks everything from a clean dashboard.",
@@ -339,7 +343,10 @@ export const Projects = () => {
           {/* Animated Responsive Grid Array */}
           <motion.div layout className="row g-4 justify-content-center">
             <AnimatePresence mode="popLayout">
-              {filteredProjects.map((project) => (
+              {filteredProjects.map((project) => {
+                const cardTitle = activeTab === "mobile" && project.mobileTitle ? project.mobileTitle : project.title;
+                const cardDesc = activeTab === "mobile" && project.mobileDesc ? project.mobileDesc : project.desc;
+                return (
                 <div key={`${activeTab}-${project.id}`} className="col-12 col-md-6 col-lg-4 d-flex">
                   <motion.div
                     layout
@@ -368,7 +375,7 @@ export const Projects = () => {
                     >
                       <img
                         src={project.img}
-                        alt={project.title}
+                        alt={cardTitle}
                         className="w-100 h-100 object-cover"
                         style={{ objectFit: "cover", transition: "transform 0.4s ease" }}
                         onMouseEnter={(e) => { e.currentTarget.style.transform = "scale(1.04)"; }}
@@ -390,12 +397,12 @@ export const Projects = () => {
                         style={{ cursor: "pointer" }}
                         onClick={() => openModal(project)}
                       >
-                        {project.title}
+                        {cardTitle}
                       </h5>
                       <p className="card-text text-secondary small flex-grow-1 mb-4 line-clamp-3">
-                        {project.desc.length > 145
-                          ? project.desc.slice(0, 145) + "..."
-                          : project.desc}
+                        {cardDesc.length > 145
+                          ? cardDesc.slice(0, 145) + "..."
+                          : cardDesc}
                       </p>
 
                       {/* Chip Micro-Tags Mapping Component */}
@@ -501,6 +508,35 @@ export const Projects = () => {
                           </a>
                         )}
 
+                        {!project.isPrivate && project.appsLink && (
+                          <a
+                            href={project.appsLink}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={(e) => e.stopPropagation()}
+                            className="btn btn-sm text-white fw-semibold d-inline-flex align-items-center text-decoration-none shadow-sm"
+                            style={{
+                              backgroundColor: "#059669",
+                              borderRadius: "8px",
+                              padding: "7px 14px",
+                              fontSize: "0.85rem",
+                              border: "none",
+                              transition: "all 0.2s ease"
+                            }}
+                            onMouseEnter={(e) => {
+                              e.currentTarget.style.backgroundColor = "#047857";
+                              e.currentTarget.style.transform = "translateY(-1px)";
+                            }}
+                            onMouseLeave={(e) => {
+                              e.currentTarget.style.backgroundColor = "#059669";
+                              e.currentTarget.style.transform = "translateY(0)";
+                            }}
+                            title="Open Android APK, iOS & Desktop Installers Hub"
+                          >
+                            <span>{project.appsLabel || "📱 Get App / APK"}</span>
+                          </a>
+                        )}
+
                         {!project.isPrivate && project.githubLink && (
                           <a
                             href={project.githubLink}
@@ -567,7 +603,8 @@ export const Projects = () => {
                     </div>
                   </motion.div>
                 </div>
-              ))}
+                );
+              })}
             </AnimatePresence>
           </motion.div>
 
@@ -594,7 +631,7 @@ export const Projects = () => {
           <>
             <Modal.Header closeButton className="border-0 pb-0">
               <Modal.Title className="fw-bold text-dark px-2 pt-2 d-flex align-items-center flex-wrap gap-2">
-                <span>{selectedProject.title}</span>
+                <span>{(activeTab === "mobile" && selectedProject.mobileTitle) ? selectedProject.mobileTitle : selectedProject.title}</span>
                 {selectedProject.isPrivate && (
                   <span className="badge bg-info bg-opacity-10 text-primary border border-info border-opacity-25 px-2.5 py-1 fs-6 fw-semibold rounded-pill">
                     🔒 {selectedProject.roleBadge || "Proprietary · Private"}
@@ -613,7 +650,7 @@ export const Projects = () => {
               </div>
               
               <h6 className="text-muted text-uppercase tracking-wider fw-bold mb-2">Project Overview</h6>
-              <p className="text-dark lh-base fs-6 mb-4">{selectedProject.desc}</p>
+              <p className="text-dark lh-base fs-6 mb-4">{(activeTab === "mobile" && selectedProject.mobileDesc) ? selectedProject.mobileDesc : selectedProject.desc}</p>
 
               {selectedProject.highlights && selectedProject.highlights.length > 0 && (
                 <>
@@ -652,6 +689,16 @@ export const Projects = () => {
                       className="btn btn-info flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-dark"
                     >
                       🚀 Launch Live App
+                    </a>
+                  )}
+                  {selectedProject.appsLink && (
+                    <a
+                      href={selectedProject.appsLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-success flex-grow-1 py-2.5 fw-bold rounded-3 shadow-sm transition-all text-white"
+                    >
+                      {selectedProject.appsLabel || "📱 Download Mobile & Desktop Apps"}
                     </a>
                   )}
                   {selectedProject.docsLink && (
